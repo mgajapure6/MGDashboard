@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MG Dashboard</title>
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <link rel="stylesheet" type="text/css" href="file-manager.css">
+
+</head>
+
+<body class="font-1">
+
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="row no-gutters">
+                <div class="col-lg-2 col-md-3">
+                    <div class="fm-content bg-light left-offcanvas-collapse">
+                        <div class="fm-content-header ">
+                            <nav class="navbar justify-content-start w-100pc">
+                                <h6>File Manager</h6>
+                                <a class="ml-auto" href="#"><i data-feather="more-horizontal"></i></a>
+                            </nav>
+                        </div>
+                        <div class="fm-content-body">
+                            <nav class="nav nav-sidebar pt-2 nano">
+                                <div class="nano-content p-2 fm-menu-list">
+                                    <div class="d-flex justify-content-between padd">
+                                        <h6>Storage</h6>
+                                        <i data-feather="more-horizontal"></i>
+                                    </div>
+                                    <nav class="fm-navigation">
+                                        <ul>
+                                            <li class="mgg-seperate"></li>
+                                            <li class="active">
+                                                <a href="#" class="nav-link active">
+                                                    <span class="nav-title">My Files</span>
+                                                    <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                </a>
+                                                <ul style="display: block;">
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Analytics</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Assets</span>
+                                                            <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                        </a>
+                                                        <ul>
+                                                            <li>
+                                                                <a href="#" class="nav-link">
+                                                                    <span class="nav-icon"><i data-feather="file"></i></span>
+                                                                    <span class="nav-title">a1.txt</span>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="#" class="nav-link">
+                                                                    <span class="nav-icon"><i data-feather="file"></i></span>
+                                                                    <span class="nav-title">b1.txt</span>
+                                                                </a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="#" class="nav-link">
+                                                                    <span class="nav-icon"><i data-feather="file"></i></span>
+                                                                    <span class="nav-title">c1.txt</span>
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Marketing</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Template</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Projects</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="folder"></i></span>
+                                                            <span class="nav-title">Source Codes</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link">
+                                                    <span class="nav-title">Shared Files</span>
+                                                    <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                </a>
+                                                <ul>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="share"></i></span>
+                                                            <span class="nav-title">index.html</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="share"></i></span>
+                                                            <span class="nav-title">chat.html</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="share"></i></span>
+                                                            <span class="nav-title">inbox.html</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link">
+                                                    <span class="nav-title">Recent Files</span>
+                                                    <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                </a>
+                                                <ul>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="file-plus"></i></span>
+                                                            <span class="nav-title">File-2f.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="file-plus"></i></span>
+                                                            <span class="nav-title">File-2f.txt</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link">
+                                                    <span class="nav-title">Starred Files</span>
+                                                    <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                </a>
+                                                <ul>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="star"></i></span>
+                                                            <span class="nav-title">File-2f.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="star"></i></span>
+                                                            <span class="nav-title">File-3f.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="star"></i></span>
+                                                            <span class="nav-title">File-4f.txt</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="mgg-seperate"></li>
+                                            <li>
+                                                <a href="#" class="nav-link">
+                                                    <span class="nav-title">Trash Files</span>
+                                                    <span class="more-icon"><i data-feather="chevron-down"></i></span>
+                                                </a>
+                                                <ul>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="trash"></i></span>
+                                                            <span class="nav-title">File-1.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="trash"></i></span>
+                                                            <span class="nav-title">File-2.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="trash"></i></span>
+                                                            <span class="nav-title">File-3.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="trash"></i></span>
+                                                            <span class="nav-title">File-4.txt</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="#" class="nav-link">
+                                                            <span class="nav-icon"><i data-feather="trash"></i></span>
+                                                            <span class="nav-title">File-5.txt</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <li class="mgg-seperate"></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-9">
+                    <div class="fm-content">
+                        <div class="fm-content-header bg-light">
+                            <nav class="navbar justify-content-start w-100pc">
+                                <a href="#" class="fm-left-toggle" data-toggle="left-offcanvas"><i data-feather="list"></i></a>
+                                <div class="form-group search-group">
+                                    <i data-feather="search" class="input-icon"></i>
+                                    <input type="search" placeholder="Search . . . ." class="form-control">
+                                </div>
+
+                                <div class="ml-auto btn-toolbar">
+                                    <a href="#"><i data-feather="star"></i></a>
+                                    <a href="#"><i data-feather="flag"></i></a>
+                                    <a href="#"><i data-feather="settings"></i></a>
+                                    <a href="#"><i data-feather="more-horizontal"></i></a>
+                                </div>
+                            </nav>
+                        </div>
+
+                        <div class="fm-content-body nano">
+                            <div class="fm-main-container nano-content">
+                                <div class="d-flex justify-content-between align-items-center mt-2 mb-4 thin-border">
+                                    <div class="section-title">Storage</div>
+                                    <a href="#">View All</a>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card blue fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <img class="s-logo" src="../../assets/img/google-drive.svg">
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-2 title">Google Drive</h6>
+                                                <div class="d-flex justify-content-between mb-1 usage">
+                                                    <div>25GB</div>
+                                                    <div>50GB</div>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-primary" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <img class="s-logo" src="../../assets/img/dropbox.svg">
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-2 title">DropBox</h6>
+                                                <div class="d-flex justify-content-between mb-1 usage">
+                                                    <div>25GB</div>
+                                                    <div>50GB</div>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-primary" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <img class="s-logo" src="../../assets/img/onedrive.svg">
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-2 title">OneDrive</h6>
+                                                <div class="d-flex justify-content-between mb-1 usage">
+                                                    <div>25GB</div>
+                                                    <div>50GB</div>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-primary" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4 mb-4 thin-border">
+                                    <div class="section-title">Folders</div>
+                                    <a href="#">View All</a>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <i class="f-logo" data-feather="folder"></i>
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-1 title">Analytics</h6>
+                                                <div class="d-flex justify-content-between count">
+                                                    <a href="#">0 files</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <i class="f-logo" data-feather="folder"></i>
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-1 title">Assets</h6>
+                                                <div class="d-flex justify-content-between count">
+                                                    <a href="#">10 files</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card fm-storage-card fm-item">
+                                            <div class="d-flex flex-column">
+                                                <div class="d-flex justify-content-between mb-3">
+                                                    <div class="logo-wrapper">
+                                                        <i class="f-logo" data-feather="folder"></i>
+                                                    </div>
+                                                    <i data-feather="more-horizontal"></i>
+                                                </div>
+                                                <h6 class="mb-1 title">Marketing</h6>
+                                                <div class="d-flex justify-content-between count">
+                                                    <a href="#">0 files</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4 mb-4 thin-border">
+                                    <div class="section-title">Recent Files</div>
+                                    <a href="#">View All</a>
+                                </div>
+                                <div class="row">
+                                    <div class="col-sm-12">
+                                        <div class="mod-table">
+                                            <table class="table row-hover-white">
+                                                <thead>
+                                                    <tr>
+                                                        <th colspan="2">Name</th>
+                                                        <th>Members</th>
+                                                        <th>Modified At</th>
+                                                        <th>Size</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr class="fm-item">
+                                                        <td class="w-30px"><i data-feather="file"></i></td>
+                                                        <td> Project Report</td>
+                                                        <td>Only you</td>
+                                                        <td>1 May 2020, 12.10 pm</td>
+                                                        <td>1.2 MB</td>
+                                                    </tr>
+                                                    <tr class="fm-item">
+                                                        <td class="w-30px"><i data-feather="file"></i></td>
+                                                        <td> Project Report</td>
+                                                        <td>2 Members</td>
+                                                        <td>1 May 2020, 12.10 pm</td>
+                                                        <td>1.2 MB</td>
+                                                    </tr>
+                                                    <tr class="fm-item">
+                                                        <td class="w-30px"><i data-feather="file"></i></td>
+                                                        <td> Project Report</td>
+                                                        <td>4 Members</td>
+                                                        <td>1 May 2020, 12.10 pm</td>
+                                                        <td>1.2 MB</td>
+                                                    </tr>
+                                                    <tr class="fm-item">
+                                                        <td class="w-30px"><i data-feather="file"></i></td>
+                                                        <td> Project Report</td>
+                                                        <td>Only you</td>
+                                                        <td>1 May 2020, 12.10 pm</td>
+                                                        <td>1.2 MB</td>
+                                                    </tr>
+                                                    <tr class="fm-item">
+                                                        <td class="w-30px"><i data-feather="file"></i></td>
+                                                        <td> Project Report</td>
+                                                        <td>10 Members</td>
+                                                        <td>1 May 2020, 12.10 pm</td>
+                                                        <td>1.2 MB</td>
+                                                    </tr>
+                                                </tbody>
+
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-sm-12">
+                    <div class="fm-content right-offcanvas-collapse">
+                        <div class="fm-content-header bg-light">
+                            <nav class="navbar justify-content-start w-100pc">
+                                <h6>Detail</h6>
+                                <a class="ml-auto" href="#"><i data-feather="more-horizontal"></i></a>
+                            </nav>
+                        </div>
+                        <div class="fm-content-body nano bg-light">
+                            <div class="detail-pane nano-content">
+                                <div class="p-3">
+                                    <div class="d-flex flex-column align-items-center">
+                                        <i class="mb-2" data-feather="file-text"></i>
+                                        <p class="mb-2">file-name.txt</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Name</p>
+                                        <p class="detail">file-name.txt</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Type</p>
+                                        <p class="detail">File</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Size</p>
+                                        <p class="detail">200kb</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Date Created</p>
+                                        <p class="detail">07-05-2020 12:25 AM</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Author</p>
+                                        <p class="detail">Mayur G</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Tag</p>
+                                        <p class="detail">mgg</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Title</p>
+                                        <p class="detail">file-name</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                    <div class="d-flex flex-column">
+                                        <p class="heading">Helth</p>
+                                        <p class="detail">good</p>
+                                    </div>
+                                    <div class="divider"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- content container ended -->
+    </main>
+    <!-- main ended -->
+
+
+    <div class="page-backdrop"></div>
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+    <script>
+        $(".fm-navigation a").on("click", function(e) {
+            var a = $(this);
+            $(this).next().is("ul") ? (e.preventDefault(), a.parent().hasClass("active") ? (a.parent().removeClass("active"), a.next().slideUp(200)) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().toggleClass("active"), a.next().slideToggle(200))) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().addClass("active"))
+        });
+
+        $('[data-toggle="left-offcanvas"]').on('click', function() {
+            $('.left-offcanvas-collapse').toggleClass('open');
+            $('body').toggleClass('page-overlay');
+        })
+
+        $('.fm-item').on('click', function() {
+            $('.right-offcanvas-collapse.out').toggleClass('open');
+            if ($('.right-offcanvas-collapse').hasClass('open')) {
+                $('body').toggleClass('page-overlay')
+            }
+        });
+
+        $('.page-backdrop').click(function() {
+            $('.left-offcanvas-collapse').removeClass('open');
+            $('.right-offcanvas-collapse').removeClass('open');
+            $('body').removeClass('page-overlay');
+        });
+
+        $(window).resize(function() {
+            if (window.matchMedia('(max-width: 991.5px)').matches) {
+                $('.right-offcanvas-collapse').addClass('out');
+            } else {
+                $('.right-offcanvas-collapse').removeClass('out');
+            }
+        });
+    </script>
+</body>
+
+</html>

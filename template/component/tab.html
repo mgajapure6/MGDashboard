@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MG Dashboard</title>
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/prism/prism.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <link rel="stylesheet" type="text/css" href="tab.css">
+
+</head>
+
+<body class="font-1 m-opened-sidebar m-pinned-sidebar">
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="d-flex justify-content-between">
+                <div class="p-2">
+                    <div class="page-title">Tab</div>
+                </div>
+                <div class="p-2">
+                    <button class="btn btn-sm btn-white btn-uppercase"><i data-feather="printer"></i> Print</button>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Basic Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div">
+                                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="contact-tab" data-toggle="tab" href="#contact" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content p-2" id="myTabContent">
+                                        <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code1" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code1" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code1" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="contact-tab" data-toggle="tab" href="#contact" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+            </li>
+        </ul>
+        <div class="tab-content p-2" id="myTabContent">
+            <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code1" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Line Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <ul class="nav nav-tabs line-tabs" id="myTab2" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" id="home-tab2" data-toggle="tab" href="#home2" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="profile-tab2" data-toggle="tab" href="#profile2" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="contact-tab2" data-toggle="tab" href="#contact2" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pt-3" id="myTabContent2">
+                                    <div class="tab-pane fade show active" id="home2" role="tabpanel" aria-labelledby="home-tab">
+                                        <h5>Home</h5>
+                                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                                            keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                                        </p>
+                                    </div>
+                                    <div class="tab-pane fade" id="profile2" role="tabpanel" aria-labelledby="profile-tab">
+                                        <h5>Profile</h5>
+                                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                                            keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                                        </p>
+                                    </div>
+                                    <div class="tab-pane fade" id="contact2" role="tabpanel" aria-labelledby="contact-tab">
+                                        <h5>Contact</h5>
+                                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                                            keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code2" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code2" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code2" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <ul class="nav nav-tabs line-tabs" id="myTab2" role="tablist">
+        <li class="nav-item">
+            <a class="nav-link active" id="home-tab2" data-toggle="tab" href="#home2" role="tab" aria-controls="home" aria-selected="true">Home</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" id="profile-tab2" data-toggle="tab" href="#profile2" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" id="contact-tab2" data-toggle="tab" href="#contact2" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+        </li>
+    </ul>
+    <div class="tab-content pt-3" id="myTabContent2">
+        <div class="tab-pane fade show active" id="home2" role="tabpanel" aria-labelledby="home-tab">
+            <h5>Home</h5>
+            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro keffiyeh
+                dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+            </p>
+        </div>
+        <div class="tab-pane fade" id="profile2" role="tabpanel" aria-labelledby="profile-tab">
+            <h5>Profile</h5>
+            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro keffiyeh
+                dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+            </p>
+        </div>
+        <div class="tab-pane fade" id="contact2" role="tabpanel" aria-labelledby="contact-tab">
+            <h5>Contact</h5>
+            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro keffiyeh
+                dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+            </p>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code2" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Round Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="round-tab-div">
+                                    <ul class="nav nav-tabs round-tabs" id="myTab3" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab3" data-toggle="tab" href="#home3" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="profile-tab3" data-toggle="tab" href="#profile3" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="contact-tab3" data-toggle="tab" href="#contact3" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content p-2" id="myTabContent3">
+                                        <div class="tab-pane fade show active" id="home3" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile3" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact3" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code3" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code3" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code3" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="round-tab-div">
+        <ul class="nav nav-tabs round-tabs" id="myTab3" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" id="home-tab3" data-toggle="tab" href="#home3" role="tab" aria-controls="home" aria-selected="true">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="profile-tab3" data-toggle="tab" href="#profile3" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="contact-tab3" data-toggle="tab" href="#contact3" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+            </li>
+        </ul>
+        <div class="tab-content p-2" id="myTabContent3">
+            <div class="tab-pane fade show active" id="home3" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile3" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact3" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code3" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Right Align Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div right-align">
+                                    <div class="d-flex justify-content-between align-content-center head-div">
+                                        <div class="block-title">Title</div>
+                                        <ul class="nav nav-tabs " id="myTab4" role="tablist">
+                                            <li class="nav-item">
+                                                <a class="nav-link active" id="home-tab4" data-toggle="tab" href="#home4" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" id="profile-tab4" data-toggle="tab" href="#profile4" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" id="contact-tab4" data-toggle="tab" href="#contact4" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-content p-2 body-div" id="myTabContent4">
+                                        <div class="tab-pane fade show active" id="home4" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile4" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact4" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code4" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code4" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code4" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div right-align">
+        <div class="d-flex justify-content-between align-content-center head-div">
+            <div class="block-title">Title</div>
+            <ul class="nav nav-tabs " id="myTab4" role="tablist">
+                <li class="nav-item">
+                    <a class="nav-link active" id="home-tab4" data-toggle="tab" href="#home4" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="profile-tab4" data-toggle="tab" href="#profile4" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="contact-tab4" data-toggle="tab" href="#contact4" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div class="tab-content p-2 body-div" id="myTabContent4">
+            <div class="tab-pane fade show active" id="home4" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile4" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact4" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code4" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Center Align Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div center-align">
+                                    <ul class="nav nav-tabs round-tabs justify-content-center" id="myTab5" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab5" data-toggle="tab" href="#home5" role="tab" aria-controls="home" aria-selected="true">Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="profile-tab5" data-toggle="tab" href="#profile5" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="contact-tab5" data-toggle="tab" href="#contact5" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content p-2 body-div" id="myTabContent5">
+                                        <div class="tab-pane fade show active" id="home5" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile5" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact5" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code5" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code5" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code5" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div center-align">
+        <ul class="nav nav-tabs round-tabs justify-content-center" id="myTab5" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" id="home-tab5" data-toggle="tab" href="#home5" role="tab" aria-controls="home" aria-selected="true">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="profile-tab5" data-toggle="tab" href="#profile5" role="tab" aria-controls="profile" aria-selected="false">Profile</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="contact-tab5" data-toggle="tab" href="#contact5" role="tab" aria-controls="contact" aria-selected="false">Contact</a>
+            </li>
+        </ul>
+        <div class="tab-content p-2 body-div" id="myTabContent5">
+            <div class="tab-pane fade show active" id="home5" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile5" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact5" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code5" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Center Align Vertical Icons Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div center-align">
+                                    <ul class="nav nav-tabs round-tabs vertical-icon-tabs justify-content-center" id="myTab6" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab6" data-toggle="tab" href="#home6" role="tab" aria-controls="home" aria-selected="true">
+                                                <i data-feather="home"></i> Home
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="profile-tab6" data-toggle="tab" href="#profile6" role="tab" aria-controls="profile" aria-selected="false">
+                                                <i data-feather="user"></i> Profile
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="contact-tab6" data-toggle="tab" href="#contact6" role="tab" aria-controls="contact" aria-selected="false">
+                                                <i data-feather="phone-call"></i>Contact
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content p-2 body-div" id="myTabContent6">
+                                        <div class="tab-pane fade show active" id="home6" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile6" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact6" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code6" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code6" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4 pt-3">
+                                    <div class="tab-pane fade show active" id="html-code6" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div center-align">
+        <ul class="nav nav-tabs round-tabs vertical-icon-tabs justify-content-center" id="myTab6" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" id="home-tab6" data-toggle="tab" href="#home6" role="tab" aria-controls="home" aria-selected="true">
+                    <i data-feather="home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="profile-tab6" data-toggle="tab" href="#profile6" role="tab" aria-controls="profile" aria-selected="false">
+                    <i data-feather="user"></i> Profile
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="contact-tab6" data-toggle="tab" href="#contact6" role="tab" aria-controls="contact" aria-selected="false">
+                    <i data-feather="phone-call"></i>Contact
+                </a>
+            </li>
+        </ul>
+        <div class="tab-content p-2 body-div" id="myTabContent6">
+            <div class="tab-pane fade show active" id="home6" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile6" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact6" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code6" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Horizontal Icons Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div center-align">
+                                    <ul class="nav nav-tabs horizontal-icon-tabs justify-content-center" id="myTab7" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab7" data-toggle="tab" href="#home7" role="tab" aria-controls="home" aria-selected="true">
+                                                <i data-feather="home"></i> Home
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="profile-tab7" data-toggle="tab" href="#profile7" role="tab" aria-controls="profile" aria-selected="false">
+                                                <i data-feather="user"></i> Profile
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="contact-tab7" data-toggle="tab" href="#contact7" role="tab" aria-controls="contact" aria-selected="false">
+                                                <i data-feather="phone-call"></i>Contact
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="tab-content p-2 body-div" id="myTabContent6">
+                                        <div class="tab-pane fade show active" id="home7" role="tabpanel" aria-labelledby="home-tab">
+                                            <h5>Home</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="profile7" role="tabpanel" aria-labelledby="profile-tab">
+                                            <h5>Profile</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                        <div class="tab-pane fade" id="contact7" role="tabpanel" aria-labelledby="contact-tab">
+                                            <h5>Contact</h5>
+                                            <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                                                retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi
+                                                qui.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code7" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code7" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code7" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div center-align">
+        <ul class="nav nav-tabs horizontal-icon-tabs justify-content-center" id="myTab7" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active" id="home-tab7" data-toggle="tab" href="#home7" role="tab" aria-controls="home" aria-selected="true">
+                    <i data-feather="home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="profile-tab7" data-toggle="tab" href="#profile7" role="tab" aria-controls="profile" aria-selected="false">
+                    <i data-feather="user"></i> Profile
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" id="contact-tab7" data-toggle="tab" href="#contact7" role="tab" aria-controls="contact" aria-selected="false">
+                    <i data-feather="phone-call"></i>Contact
+                </a>
+            </li>
+        </ul>
+        <div class="tab-content p-2 body-div" id="myTabContent6">
+            <div class="tab-pane fade show active" id="home7" role="tabpanel" aria-labelledby="home-tab">
+                <h5>Home</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="profile7" role="tabpanel" aria-labelledby="profile-tab">
+                <h5>Profile</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+            <div class="tab-pane fade" id="contact7" role="tabpanel" aria-labelledby="contact-tab">
+                <h5>Contact</h5>
+                <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro
+                    keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.
+                </p>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code7" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Vertical Tabs</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" data-toggle="dropdown"><i data-feather="more-horizontal"></i></a>
+                                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Seperated</a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <div class="tab-div vertical-tab">
+                                    <div class="d-flex">
+                                        <div class="w-25pc">
+                                            <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                                                <a class="nav-link active" id="v-pills-home-tab" data-toggle="pill" href="#v-pills-home" role="tab" aria-controls="v-pills-home" aria-selected="true">Home</a>
+                                                <a class="nav-link" id="v-pills-profile-tab" data-toggle="pill" href="#v-pills-profile" role="tab" aria-controls="v-pills-profile" aria-selected="false">Profile</a>
+                                                <a class="nav-link" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">Messages</a>
+                                                <a class="nav-link" id="v-pills-settings-tab" data-toggle="pill" href="#v-pills-settings" role="tab" aria-controls="v-pills-settings" aria-selected="false">Settings</a>
+                                            </div>
+                                        </div>
+                                        <div class="divider-vertical"></div>
+                                        <div class="w-75pc">
+                                            <div class="tab-content" id="v-pills-tabContent">
+                                                <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+                                                    <h5>Home</h5>
+                                                    <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit
+                                                        butcher retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher
+                                                        voluptate nisi qui.</p>
+                                                </div>
+                                                <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">
+                                                    <h5>Profile</h5>
+                                                    <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit
+                                                        butcher retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher
+                                                        voluptate nisi qui.</p>
+                                                </div>
+                                                <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab">
+                                                    <h5>Message</h5>
+                                                    <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit
+                                                        butcher retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher
+                                                        voluptate nisi qui.</p>
+                                                </div>
+                                                <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab">
+                                                    <h5>Settings</h5>
+                                                    <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit
+                                                        butcher retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher
+                                                        voluptate nisi qui.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code8" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code8" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code8" role="tabpanel" aria-labelledby="html-tab">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <div class="tab-div vertical-tab">
+        <div class="d-flex">
+            <div class="w-25pc">
+                <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                    <a class="nav-link active" id="v-pills-home-tab" data-toggle="pill" href="#v-pills-home" role="tab" aria-controls="v-pills-home" aria-selected="true">Home</a>
+                    <a class="nav-link" id="v-pills-profile-tab" data-toggle="pill" href="#v-pills-profile" role="tab" aria-controls="v-pills-profile" aria-selected="false">Profile</a>
+                    <a class="nav-link" id="v-pills-messages-tab" data-toggle="pill" href="#v-pills-messages" role="tab" aria-controls="v-pills-messages" aria-selected="false">Messages</a>
+                    <a class="nav-link" id="v-pills-settings-tab" data-toggle="pill" href="#v-pills-settings" role="tab" aria-controls="v-pills-settings" aria-selected="false">Settings</a>
+                </div>
+            </div>
+            <div class="divider-vertical"></div>
+            <div class="w-75pc">
+                <div class="tab-content" id="v-pills-tabContent">
+                    <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+                        <h5>Home</h5>
+                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                            retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate
+                            nisi qui.</p>
+                    </div>
+                    <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">
+                        <h5>Profile</h5>
+                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                            retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate
+                            nisi qui.</p>
+                    </div>
+                    <div class="tab-pane fade" id="v-pills-messages" role="tabpanel" aria-labelledby="v-pills-messages-tab">
+                        <h5>Message</h5>
+                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                            retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate
+                            nisi qui.</p>
+                    </div>
+                    <div class="tab-pane fade" id="v-pills-settings" role="tabpanel" aria-labelledby="v-pills-settings-tab">
+                        <h5>Settings</h5>
+                        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher
+                            retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate
+                            nisi qui.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code8" role="tabpanel" aria-labelledby="js-tab">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- content container ended -->
+    </main>
+    <!-- main ended -->
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/plugins/prism/prism.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+</body>
+
+</html>

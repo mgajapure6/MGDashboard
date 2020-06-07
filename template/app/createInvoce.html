@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>MGG Dashboard</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <!-- <link rel="stylesheet" type="text/css" href="createInvoice.css"> -->
+    <style>
+        body {
+            margin: 0;
+            height: 100%;
+            color: #5f5f5f;
+        }
+        
+        p,
+        h3,
+        h4,
+        h5,
+        h6 {
+            margin: 0;
+        }
+        
+        .m-wrapper {
+            padding-top: 48px;
+        }
+        
+        .content-container {
+            padding: 0.1rem;
+        }
+        
+        .container {
+            min-width: 100%;
+            padding: 0;
+        }
+        
+        .main-container {
+            padding: 0rem !important;
+            padding-top: .65rem !important;
+        }
+        
+        .left-content,
+        .invoice-content {
+            height: calc(100vh - 62px);
+            display: grid;
+            grid-template-rows: 60px 1fr;
+        }
+        
+        .left-content-body {
+            border-right: 1px solid #e2e2e2;
+        }
+        
+        .nav-sidebar {
+            flex-direction: column;
+        }
+        
+        .nav-sidebar .nav-link {
+            display: flex;
+            align-items: center;
+            color: #1b2e4b;
+            border-radius: 20px;
+            margin: 5px;
+        }
+        
+        .nav-sidebar .nav-link svg {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2.3px;
+            margin-right: 12px;
+            color: #5f5f5f;
+            /* fill: rgba(27, 46, 75, 0.06); */
+        }
+        
+        .nav-sidebar .nav-link .badge {
+            margin-left: auto;
+            color: #75787a;
+            font-weight: 400;
+            font-size: 12px;
+        }
+        
+        .nav-sidebar .nav-link:hover {
+            color: #fff;
+            background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+        }
+        
+        .nav-sidebar .nav-link:hover .badge,
+        .nav-sidebar .nav-link:hover svg {
+            color: #fff;
+        }
+        
+        .nav-sidebar .nav-link.active {
+            color: #fff;
+            background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+            -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+        }
+        
+        .nav-sidebar .nav-link.active .badge,
+        .nav-sidebar .nav-link.active svg {
+            color: #fff;
+        }
+        
+        .left-content-header .navbar,
+        .invoice-content-header .navbar {
+            height: 60px;
+            border-bottom: 1px solid rgb(235, 235, 235);
+        }
+        
+        .in-logo img,
+        .in-qr img {
+            width: 65px;
+            height: 65px;
+        }
+        
+        .uppercase {
+            text-transform: uppercase;
+        }
+        
+        .border-b {
+            border-bottom: 1px solid #e2e2e2;
+        }
+        
+        .border-t {
+            border-top: 1px solid #e2e2e2;
+        }
+        
+        .border-l {
+            border-left: 1px solid #e2e2e2;
+        }
+        
+        .border-r {
+            border-right: 1px solid #e2e2e2;
+        }
+        
+        .table.no-border th,
+        .table.no-border td {
+            border: 0;
+        }
+        
+        .in-info-table th {
+            padding: .3rem;
+            padding-left: 0;
+        }
+        
+        table.invoice-table tbody tr:hover {
+            -webkit-box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.16), 0 3px 3px 0 rgba(0, 0, 0, 0.23);
+            box-shadow: 0 3px 6px 0 rgba(90, 41, 185, 0.05), 0 3px 6px 0 rgba(107, 77, 197, 0.07);
+            background-color: #fff;
+            color: #5f5f5f;
+            border-radius: 20px;
+        }
+        
+        table.invoice-table td:first-child,
+        table.invoice-table th:first-child {
+            border-radius: 30px 0 0 30px;
+        }
+        
+        table.invoice-table td:last-child,
+        table.invoice-table th:last-child {
+            border-radius: 0 30px 30px 0;
+        }
+        
+        table.invoice-table td {
+            vertical-align: middle;
+            background: #fff;
+            transition: all 0.2s ease;
+            font-size: 13px;
+            color: #5f5f5f;
+            border: 0 !important;
+            -webkit-box-shadow: 6px -1px 3px 0 rgba(0, 0, 0, 0.07), 1px 1px 3px 0 rgba(0, 0, 0, 0.15);
+            box-shadow: 6px -1px 3px 0 rgba(0, 0, 0, 0.07), 1px 1px 3px 0 rgba(0, 0, 0, 0.15);
+        }
+        
+        table.invoice-table>thead>tr>th,
+        table.invoice-table>tbody>tr>th,
+        table.invoice-table>tfoot>tr>th,
+        table.invoice-table>thead>tr>td,
+        table.invoice-table>tbody>tr>td,
+        table.invoice-table>tfoot>tr>td {
+            padding: 14px;
+            line-height: 20px;
+            text-align: left;
+        }
+        
+        table.invoice-table th {
+            font-weight: 600;
+            font-size: 13px;
+            vertical-align: middle;
+            border: 0 !important;
+            -webkit-box-shadow: 6px -1px 3px 0 rgba(0, 0, 0, 0.07), 1px 1px 3px 0 rgba(0, 0, 0, 0.15);
+            box-shadow: 6px -1px 3px 0 rgba(0, 0, 0, 0.07), 1px 1px 3px 0 rgba(0, 0, 0, 0.15);
+        }
+        
+        table.invoice-table tfoot th {
+            background-color: #fff;
+            border-color: transparent;
+        }
+        
+        table.invoice-table {
+            background-color: transparent;
+            width: 100%;
+            max-width: 100%;
+            border-collapse: separate !important;
+            border-spacing: 0 10px !important;
+        }
+        
+        table.invoice-table tr.no-item td {
+            border-radius: 30px !important;
+        }
+        
+        table.invoice-table>thead th {
+            white-space: nowrap;
+            background-color: #2b22ff;
+            color: #fff;
+        }
+        
+        #partyDetailDiv p {
+            margin-bottom: 6px;
+        }
+        
+        .sign-box {
+            min-width: 200px;
+        }
+        
+        .total-div,
+        .tc-div {
+            width: 100%;
+        }
+        
+        .table.no-border td,
+        .table.no-border th {
+            padding: 0.3rem;
+            vertical-align: middle;
+            border: 0;
+        }
+        
+        table.invoice-table svg {
+            width: 18px;
+            height: 18px;
+            color: #5f5f5f;
+        }
+        
+        table.invoice-table {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body class="font-1">
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="row print-row no-gutters">
+                <div class="col-lg-2 no-print">
+                    <div class="left-content list-offcanvas-collapse">
+                        <div class="left-content-header bg-light">
+                            <nav class="navbar navbar-light justify-content-between">
+                                <h6> Create Invoice</h6>
+                                <i data-feather="more-horizontal"></i>
+                            </nav>
+                        </div>
+                        <div class="left-content-body">
+                            <nav class="nav nav-sidebar pt-2 nano">
+                                <div class="nano-content p-2 in-menu-list">
+                                    <a href="#" class="nav-link active" onclick="openInvoiceModal()"><i data-feather="inbox"></i><span>Invoice Detail</span> <span class="badge">20</span></a>
+                                    <a href="#" class="nav-link" onclick="openPartyModal()"><i data-feather="star"></i> <span>Party Detail</span> <span class="badge">3</span></a>
+                                    <a href="#" class="nav-link" onclick="openItemModal('N')"><i data-feather="flag"></i> <span>Item Detail</span> <span class="badge">10</span></a>
+                                    <a href="#" class="nav-link" onclick="openTermsModal()"><i data-feather="send"></i> <span>Terms & C</span> <span class="badge">8</span></a>
+                                    <div class="divider"></div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-10 print-div">
+                    <div class="invoice-content bg-light">
+                        <div class="invoice-content-header">
+                            <nav class="navbar navbar-light justify-content-between">
+                                <p>Tax No : <b class="t-taxno"> 27TUD86767BC9878</b></p>
+                                <h4> Tax Invoice</h4>
+                                <p>Original Copy</p>
+                            </nav>
+                        </div>
+                        <div class="invoice-content-body nano">
+                            <div class="nano-content">
+                                <div class="d-flex justify-content-between align-items-center p-3 border-b">
+                                    <div class="in-logo">
+                                        <img src="https://s3-eu-west-1.amazonaws.com/htmlpdfapi.production/free_html5_invoice_templates/example2/logo.png">
+                                    </div>
+                                    <div class="in-company-detail d-flex flex-column align-items-center">
+                                        <h3 class="c_name uppercase lg-title" id="companyNameTitle">
+                                            Shri Ganesh Oil & Flour Mills
+                                        </h3>
+                                        <p class="uppercase no-mrg sm-title" id="companyAddressTitle">
+                                            ram mandir ward, bhandara
+                                        </p>
+                                        <p class="uppercase no-mrg sm-title" id="companyConatactTitle">
+                                            07184-252395, 8765789878
+                                        </p>
+                                    </div>
+                                    <div class="in-qr">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/QR_code_for_mobile_English_Wikipedia.svg/1200px-QR_code_for_mobile_English_Wikipedia.svg.png">
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between pl-3 pr-3 pt-2">
+                                    <div class="d-flex flex-column" id="partyDetailDiv">
+                                        <p class="uppercase">
+                                            <a href="javascript:;" onclick="openPartyModal()"><u>Party Details :</u></a>
+                                        </p>
+                                        <p class="uppercase">
+                                            GEETA Enterprises, sangadi
+                                        </p>
+                                        <p class="uppercase">
+                                            Near Gajanan mandir,
+                                        </p>
+                                        <p class="uppercase">
+                                            Sangadi.
+                                        </p>
+                                    </div>
+                                    <div class="d-flex flex-column" id="invoiceDetailDiv">
+                                        <p class="uppercase no-mrg sm-title">
+                                            <a href="javascript:;" onclick="openInvoiceModal()"><u>Invoice Details :</u></a>
+                                        </p>
+                                        <table class="table no-border in-info-table">
+                                            <tr>
+                                                <th class="pr-5">Invoice No</th>
+                                                <th class="invoice_no text-right">#0999</th>
+                                            </tr>
+                                            <tr>
+                                                <th class="pr-5">Invoice Date</th>
+                                                <th class="invoice_date text-right">08/01/2019</th>
+                                            </tr>
+                                            <tr>
+                                                <th class="pr-5">Due Date </th>
+                                                <th class="p_state text-right">08/01/2019</th>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="d-flex pl-3 pr-3 table-responsive">
+                                    <table class=" table invoice-table" id="itmTable">
+                                        <thead class="">
+                                            <tr>
+                                                <th scope="col" class="text-center">SN</th>
+                                                <th scope="col">Item Description</th>
+                                                <th scope="col" class="text-right">Quantity</th>
+                                                <th scope="col" class="text-right">Unit Price</th>
+                                                <th scope="col" class="text-right">Total Amount</th>
+                                                <th scope="col" class="no-print text-center">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="no-item">
+                                                <td colspan="6" class="text-center">No Items Added.. Please Add Item..</td>
+                                            </tr>
+                                        </tbody>
+                                        <tfoot>
+                                            <tr>
+                                                <th colspan="2" class="text-right">Total</th>
+                                                <th class="text-right tftot-qty">0.00</th>
+                                                <th class="text-right tftot-up">0.00</th>
+                                                <th class="text-right tftot-totA">0.00</th>
+                                                <th class="no-print"></th>
+                                            </tr>
+                                        </tfoot>
+                                    </table>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <div class="d-flex border-t tc-div p-2">
+                                        <table class="table no-border padd5 totTable">
+                                            <thead>
+                                                <tr>
+                                                    <td style="border: 0;"><a href="javascript:;" onclick="openTermsModal()"><b><u>Terms & Conditions</u></b></a></td>
+                                                </tr>
+                                            </thead>
+                                            <tr>
+                                                <td id="term1Title">1. Total Discount Amount</td>
+                                            </tr>
+                                            <tr>
+                                                <td id="term2Title">2. Total Taxable Amount</td>
+                                            </tr>
+                                            <tr>
+                                                <td id="term3Title">3. Total CGST Amount</td>
+                                            </tr>
+                                            <tr>
+                                                <td id="term4Title">4. Total SGST Amount </td>
+                                            </tr>
+                                            <tr>
+                                                <td id="term5Title">5. Total IGST Amount </td>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                    <div class="d-flex justify-content-center align-items-end sign-box pb-3 border-l border-t border-r">
+                                        <b class="sign">Authority Signature</b>
+                                    </div>
+                                    <div class="d-flex border-t total-div p-2">
+                                        <table class="table no-border padd5 totTable">
+                                            <tr>
+                                                <th>Discount Amount</th>
+                                                <th class="tot-disc text-right">0.00</th>
+                                            </tr>
+                                            <tr>
+                                                <th>Tax Amount</th>
+                                                <th class="tot-taxaAmt text-right">0.00</th>
+                                            </tr>
+                                            <tr>
+                                                <th>Grand Total Amount </th>
+                                                <th class="grand-totAmt text-right">0.00</th>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal" id="invoiceModalForm" tabindex="-1" role="dialog" aria-labelledby="invoiceModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom-0">
+                            <h5 class="modal-title" id="invoiceModalLabel">invoice Detail</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <label for="invFromNameInput">From name</label>
+                                <input type="text" class="form-control" id="invFromNameInput" placeholder="Enter form-control Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="invFromAddrInput">From Address</label>
+                                <input type="text" class="form-control" id="invFromAddrInput" placeholder="Enter Frtom Address">
+                            </div>
+                            <div class="form-group">
+                                <label for="invFromStateSelect">From State</label>
+                                <select class="form-control" id="invFromStateSelect">
+                                    <option value="null">Select From State</option>
+                                    <option value="27">Maharashtra (27)</option>
+                                </select>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromContactInput">Contact Numbers</label>
+                                        <input type="text" class="form-control" id="invFromContactInput" placeholder="Enter Contact Numbers">
+                                        <small>e.g. 07777-555555, 9989999978</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromGstinInput">From Gstin / Uin number</label>
+                                        <input type="text" class="form-control" id="invFromGstinInput" placeholder="Enter From Gstn / Uin number">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromInvNoInput">Invoice Number</label>
+                                        <input type="text" class="form-control" id="invFromInvNoInput" placeholder="Enter Invoice Numbers">
+                                        <small>e.g. INV-0001, 0001</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromInvDateInput">Invoice Date</label>
+                                        <input type="text" class="form-control" id="invFromInvDateInput" placeholder="Enter Invoice Date">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromLogoInput">Company Logo</label>
+                                        <input type="file" class="form-control" id="invFromLogoInput">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="invFromQRImgInput">QR Code Image</label>
+                                        <input type="file" class="form-control" id="invFromQRImgInput">
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="modal-footer border-top-0 d-flex justify-content-center">
+                            <button type="button" class="btn btn-default">Clear</button>
+                            <button type="button" class="btn btn-success" onclick="saveInvoiceDetail()" data-dismiss="modal" aria-label="Close" id="invFromSubmitBtn">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal" id="partyModalForm" tabindex="-1" role="dialog" aria-labelledby="partyModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom-0">
+                            <h5 class="modal-title" id="partyModalLabel">Party Detail</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <label for="partyNameInput">Party name</label>
+                                <input type="text" class="form-control" id="partyNameInput" placeholder="Enter Party Name">
+                                <small id="partyNameInputHelp" class="form-text text-muted">e.g. Reliance Degital infotech
+                                    Pvt. Ltd.</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="partyStateSelect">Party State</label>
+                                <select class="form-control" id="partyStateSelect">
+                                    <option value="null">Select Party State</option>
+                                    <option value="27">Maharashtra (27)</option>
+                                </select>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="cityInput">City / Village</label>
+                                        <input type="text" class="form-control" id="cityInput" placeholder="Enter city or village name">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="partyGstinInput">Party Tax number</label>
+                                        <input type="text" class="form-control" id="partyGstinInput" placeholder="Enter Party Gstn / Uin number">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="partyAddrInput">Party Address</label>
+                                <textarea rows="3" class="form-control" id="partyAddrInput" placeholder="Enter Party Address"></textarea>
+                            </div>
+
+                        </div>
+                        <div class="modal-footer border-top-0 d-flex justify-content-center">
+                            <button type="button" class="btn btn-default">Clear</button>
+                            <button type="button" class="btn btn-success" onclick="saveParty()" data-dismiss="modal" aria-label="Close">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal" id="itemModalForm" tabindex="-1" role="dialog" aria-labelledby="itemModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom-0">
+                            <h5 class="modal-title" id="itemModalLabel">Add Item</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <label for="itemNameInput">Item name or Description</label>
+                                <input type="text" class="form-control" id="itemNameInput" placeholder="Enter Item Name or Description">
+                                <small id="partyNameInputHelp" class="form-text text-muted">e.g. Samsung Note 10 Plus Aqua Glow
+                                    4g</small>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="itemQtyInput">Quantity</label>
+                                        <input type="text" class="form-control" id="itemQtyInput" placeholder="Enter Quantity" onkeyup="calculateItemModalTotal()">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="itemUOMSelect">Unit Of Measurment</label>
+                                        <select class="form-control" id="itemUOMSelect">
+                                            <option value="null">Select UOM</option>
+                                            <option value="BAG">BAG</option>
+                                            <option value="NOS">NOS</option>
+                                            <option value="UNIT">UNIT</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="form-group">
+                                        <label for="itemUnitPriceInput">Item Unit Price</label>
+                                        <input type="text" class="form-control" id="itemUnitPriceInput" placeholder="Enter Item Unit Price" onkeyup="calculateItemModalTotal()">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <table class="table no-border itemAmountTable" id="itemAmountTable">
+                                        <tr>
+                                            <th>Items Amount</th>
+                                            <th class="itm-itmsAmt right">0.00</th>
+                                        </tr>
+                                        <tr>
+                                            <th>Tax Amount </th>
+                                            <th class="itm-totTaxAmt right">0.00</th>
+                                        </tr>
+                                        <tr>
+                                            <th>Total Amount </th>
+                                            <th class="itm-totAmt right">0.00</th>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer d-flex justify-content-center">
+                            <input type="hidden" id="itemEditTrIndex">
+                            <button type="button" class="btn btn-default">Clear</button>
+                            <button type="button" class="btn btn-success" data-dismiss="modal" onclick="saveItem('N')" id="saveItemBtn">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal" id="termsModalForm" tabindex="-1" role="dialog" aria-labelledby="termsModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom-0">
+                            <h5 class="modal-title" id="termsModalLabel">Terms & Conditions</h5>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <label for="term1Input">Term & Condition 1</label>
+                                <input type="text" class="form-control" id="term1Input" placeholder="Enter Term 1">
+                            </div>
+                            <div class="form-group">
+                                <label for="term2Input">Term & Condition 2</label>
+                                <input type="text" class="form-control" id="term2Input" placeholder="Enter Term 2">
+                            </div>
+                            <div class="form-group">
+                                <label for="term3Input">Term & Condition 3</label>
+                                <input type="text" class="form-control" id="term3Input" placeholder="Enter Term 3">
+                            </div>
+                            <div class="form-group">
+                                <label for="term4Input">Term & Condition 4</label>
+                                <input type="text" class="form-control" id="term4Input" placeholder="Enter Term 4">
+                            </div>
+                            <div class="form-group">
+                                <label for="term5Input">Term & Condition 5</label>
+                                <input type="text" class="form-control" id="term5Input" placeholder="Enter Term 5">
+                            </div>
+                        </div>
+                        <div class="modal-footer border-top-0 d-flex justify-content-center">
+                            <button type="button" class="btn btn-default">Clear</button>
+                            <button type="button" class="btn btn-success" onclick="saveTerms()" data-dismiss="modal" aria-label="Close">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- content container ended -->
+    </main>
+    <!-- main ended -->
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+
+    <!-- page lavel js -->
+    <script src="createInvoice.js"></script>
+</body>
+
+</html>

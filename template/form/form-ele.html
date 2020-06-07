@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MG Dashboard</title>
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/prism/prism.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <link rel="stylesheet" type="text/css" href="forms.css">
+</head>
+
+<body class="font-1">
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="d-flex justify-content-between">
+                <div class="p-2 d-flex">
+                    <div class="page-title">Form Elements</div>
+
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="#">Forms</a></li>
+                            <li class="breadcrumb-item active">Form Elements</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="p-2">
+                    <button class="btn btn-sm btn-white btn-uppercase"><i data-feather="printer"></i> Print</button>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-lg-6 col-sm-12 mb-3">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="sub-title">Basic Controls</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action"><i data-feather="more-horizontal"></i></a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="design">
+                                <form>
+                                    <div class="card-body">
+                                        <div class="form-group mb-8">
+                                            <div class="alert alert-custom alert-secondary" role="alert">
+                                                <div class="alert-text">
+                                                    The example form below demonstrates common HTML form elements that receive updated styles from Bootstrap with additional classes.
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Email address</label>
+                                            <input type="email" class="form-control" placeholder="Enter email">
+                                            <span class="form-text text-muted">We'll never share your email with anyone else.</span>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="exampleInputPassword1">Password</label>
+                                            <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Static:</label>
+                                            <p class="form-control-plaintext text-muted">email@example.com</p>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="exampleSelect1">Example select</label>
+                                            <select class="form-control" id="exampleSelect1">
+                                                <option>1</option>
+                                                <option>2</option>
+                                                <option>3</option>
+                                                <option>4</option>
+                                                <option>5</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="exampleSelect2">Example multiple select</label>
+                                            <select multiple="" class="form-control" id="exampleSelect2">
+                                                <option>1</option>
+                                                <option>2</option>
+                                                <option>3</option>
+                                                <option>4</option>
+                                                <option>5</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group mb-1">
+                                            <label for="exampleTextarea">Example textarea</label>
+                                            <textarea class="form-control" id="exampleTextarea" rows="3"></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="card-footer">
+                                        <button type="reset" class="btn btn-sm btn-uppercase btn-primary mr-2">Submit</button>
+                                        <button type="reset" class="btn btn-sm btn-uppercase btn-secondary">Cancel</button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="code d-none p-3">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code1" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code1" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code1" role="tabpanel" aria-labelledby="html-tab1">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <form>
+        <div class="card-body">
+            <div class="form-group mb-8">
+                <div class="alert alert-custom alert-secondary" role="alert">
+                    <div class="alert-icon"><span class="svg-icon svg-icon-primary svg-icon-xl"></span></div>
+                    <div class="alert-text">
+                        The example form below demonstrates common HTML form elements that receive updated styles from Bootstrap with additional classes.
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Email address</label>
+                <input type="email" class="form-control" placeholder="Enter email">
+                <span class="form-text text-muted">We'll never share your email with anyone else.</span>
+            </div>
+            <div class="form-group">
+                <label for="exampleInputPassword1">Password</label>
+                <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+            </div>
+            <div class="form-group">
+                <label>Static:</label>
+                <p class="form-control-plaintext text-muted">email@example.com</p>
+            </div>
+            <div class="form-group">
+                <label for="exampleSelect1">Example select</label>
+                <select class="form-control" id="exampleSelect1">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="exampleSelect2">Example multiple select</label>
+                <select multiple="" class="form-control" id="exampleSelect2">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                </select>
+            </div>
+            <div class="form-group mb-1">
+                <label for="exampleTextarea">Example textarea</label>
+                <textarea class="form-control" id="exampleTextarea" rows="3"></textarea>
+            </div>
+        </div>
+        <div class="card-footer">
+            <button type="reset" class="btn btn-sm btn-uppercase btn-primary mr-2">Submit</button>
+            <button type="reset" class="btn btn-sm btn-uppercase btn-secondary">Cancel</button>
+        </div>
+    </form>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code1" role="tabpanel" aria-labelledby="js-tab1">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-12 mb-3">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="sub-title">Input Control States</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="design">
+                                <form class="form">
+                                    <div class="card-body">
+                                        <div class="form-group form-group-last">
+                                            <div class="alert alert-custom alert-secondary" role="alert">
+                                                <div class="alert-text">
+                                                    Add the <code>disabled</code> or <code>readonly</code> boolean attribute on an input to prevent user interactions. Disabled inputs appear lighter and add a <code>not-allowed</code> cursor.
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Disabled Input</label>
+                                            <input type="email" class="form-control" disabled="disabled" placeholder="Disabled input">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Disabled select</label>
+                                            <select class="form-control" disabled="disabled">
+                                                <option>1</option>
+                                                <option>2</option>
+                                                <option>3</option>
+                                                <option>4</option>
+                                                <option>5</option>
+                                            </select>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="exampleTextarea">Disabled textarea</label>
+                                            <textarea class="form-control" disabled="disabled" rows="3"></textarea>
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Readonly Input</label>
+                                            <input type="email" class="form-control" readonly="" placeholder="Readonly input">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="exampleTextarea">Readonly textarea</label>
+                                            <textarea class="form-control" readonly="" rows="3"></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="card-footer">
+                                        <button type="reset" class="btn btn-sm btn-uppercase btn-primary mr-2">Submit</button>
+                                        <button type="reset" class="btn btn-sm btn-uppercase btn-secondary">Cancel</button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="code d-none p-3">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code2" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code2" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code2" role="tabpanel" aria-labelledby="html-tab2">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <form class="form">
+        <div class="card-body">
+            <div class="form-group form-group-last">
+                <div class="alert alert-custom alert-secondary" role="alert">
+                    <div class="alert-text">
+                        Add the <code>disabled</code> or <code>readonly</code> boolean attribute on an input to prevent user interactions. Disabled inputs appear lighter and add a <code>not-allowed</code> cursor.
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Disabled Input</label>
+                <input type="email" class="form-control" disabled="disabled" placeholder="Disabled input">
+            </div>
+            <div class="form-group">
+                <label>Disabled select</label>
+                <select class="form-control" disabled="disabled">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="exampleTextarea">Disabled textarea</label>
+                <textarea class="form-control" disabled="disabled" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Readonly Input</label>
+                <input type="email" class="form-control" readonly="" placeholder="Readonly input">
+            </div>
+            <div class="form-group">
+                <label for="exampleTextarea">Readonly textarea</label>
+                <textarea class="form-control" readonly="" rows="3"></textarea>
+            </div>
+        </div>
+        <div class="card-footer">
+            <button type="reset" class="btn btn-sm btn-uppercase btn-primary mr-2">Submit</button>
+            <button type="reset" class="btn btn-sm btn-uppercase btn-secondary">Cancel</button>
+        </div>
+    </form>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code2" role="tabpanel" aria-labelledby="js-tab2">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-sm-12 mb-3">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="sub-title">Form controls - Square</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <form>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlInput1">Email address</label>
+                                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleDesabledFormControlInput1">Disabled Input</label>
+                                        <input type="text" class="form-control" id="exampleDesabledFormControlInput1" placeholder="Input Disabled" disabled>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlSelect1">Example select</label>
+                                        <select class="form-control" id="exampleFormControlSelect1">
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                      </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlSelect2">Example multiple select</label>
+                                        <select multiple class="form-control" id="exampleFormControlSelect2">
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                      </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlTextarea1">Example textarea</label>
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleDesabledFormControlTextarea1">Disabled textarea</label>
+                                        <textarea class="form-control" id="exampleDesabledFormControlTextarea1" rows="3" disabled></textarea>
+                                    </div>
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Checkbox</div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck1">
+                                                <label class="custom-control-label" for="customCheck1">Custom checkbox</label>
+                                            </div>
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck2" disabled="">
+                                                <label class="custom-control-label" for="customCheck2">Custom checkbox (disabled)</label>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck3" checked="">
+                                                <label class="custom-control-label" for="customCheck3">Custom checkbox (checked)</label>
+                                            </div>
+                                            <div class="custom-control custom-checkbox">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck4" checked="" disabled="">
+                                                <label class="custom-control-label" for="customCheck4">Custom checkbox (checked disabled)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Radio Buttons</div>
+                                    </div>
+
+                                    <div class="d-flex  justify-content-between">
+                                        <div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input" checked="">
+                                                <label class="custom-control-label" for="customRadio1">Custom radio</label>
+                                            </div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
+                                                <label class="custom-control-label" for="customRadio2">Custom radio</label>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio3" name="customRadio2" class="custom-control-input" checked="" disabled="">
+                                                <label class="custom-control-label" for="customRadio3">Custom radio (disabled)</label>
+                                            </div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio4" name="customRadio2" class="custom-control-input" disabled="">
+                                                <label class="custom-control-label" for="customRadio4">Custom radio (disabled)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Input Groups</div>
+                                    </div>
+
+                                    <div class="input-group mgb-20px">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-b" id="basic-addon1">@</span>
+                                        </div>
+                                        <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                                    </div>
+
+                                    <div class="input-group mgb-20px">
+                                        <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+                                        <div class="input-group-append">
+                                            <span class="input-group-text bg-b" id="basic-addon2">@example.com</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="input-group mgb-20px">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-b">$</span>
+                                        </div>
+                                        <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+                                        <div class="input-group-append">
+                                            <span class="input-group-text bg-b">.00</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="input-group mgb-20px">
+                                        <div class="input-group-prepend">
+                                            <div class="input-group-text">
+                                                <div class="custom-control custom-checkbox">
+                                                    <input type="checkbox" class="custom-control-input" id="customCheck10" checked>
+                                                    <label class="custom-control-label" for="customCheck10"></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <input type="text" class="form-control" aria-label="Text input with checkbox">
+                                    </div>
+
+                                    <div class="input-group mgb-20px">
+                                        <button class="btn btn-outline-light dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</button>
+                                        <div class="dropdown-menu tx-13">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div role="separator" class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Separated link</a>
+                                        </div>
+                                        <input type="text" class="form-control" aria-label="Text input with dropdown button">
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code3" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code3" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code3" role="tabpanel" aria-labelledby="html-tab3">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <form>
+        <div class="form-group">
+            <label for="exampleFormControlInput1">Email address</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        <div class="form-group">
+            <label for="exampleDesabledFormControlInput1">Disabled Input</label>
+            <input type="text" class="form-control" id="exampleDesabledFormControlInput1" placeholder="Input Disabled" disabled>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlSelect1">Example select</label>
+            <select class="form-control" id="exampleFormControlSelect1">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlSelect2">Example multiple select</label>
+            <select multiple class="form-control" id="exampleFormControlSelect2">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlTextarea1">Example textarea</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="exampleDesabledFormControlTextarea1">Disabled textarea</label>
+            <textarea class="form-control" id="exampleDesabledFormControlTextarea1" rows="3" disabled></textarea>
+        </div>
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Checkbox</div>
+        </div>
+
+        <div class="d-flex justify-content-between">
+            <div>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="customCheck1">
+                    <label class="custom-control-label" for="customCheck1">Custom checkbox</label>
+                </div>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="customCheck2" disabled="">
+                    <label class="custom-control-label" for="customCheck2">Custom checkbox (disabled)</label>
+                </div>
+            </div>
+            <div>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="customCheck3" checked="">
+                    <label class="custom-control-label" for="customCheck3">Custom checkbox (checked)</label>
+                </div>
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" id="customCheck4" checked="" disabled="">
+                    <label class="custom-control-label" for="customCheck4">Custom checkbox (checked disabled)</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Radio Buttons</div>
+        </div>
+
+        <div class="d-flex  justify-content-between">
+            <div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input" checked="">
+                    <label class="custom-control-label" for="customRadio1">Custom radio</label>
+                </div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
+                    <label class="custom-control-label" for="customRadio2">Custom radio</label>
+                </div>
+            </div>
+            <div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio3" name="customRadio2" class="custom-control-input" checked="" disabled="">
+                    <label class="custom-control-label" for="customRadio3">Custom radio (disabled)</label>
+                </div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio4" name="customRadio2" class="custom-control-input" disabled="">
+                    <label class="custom-control-label" for="customRadio4">Custom radio (disabled)</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Input Groups</div>
+        </div>
+
+        <div class="input-group mgb-20px">
+            <div class="input-group-prepend">
+                <span class="input-group-text bg-b" id="basic-addon1">@</span>
+            </div>
+            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+        </div>
+
+        <div class="input-group mgb-20px">
+            <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+            <div class="input-group-append">
+                <span class="input-group-text bg-b" id="basic-addon2">@example.com</span>
+            </div>
+        </div>
+
+        <div class="input-group mgb-20px">
+            <div class="input-group-prepend">
+                <span class="input-group-text bg-b">$</span>
+            </div>
+            <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+            <div class="input-group-append">
+                <span class="input-group-text bg-b">.00</span>
+            </div>
+        </div>
+
+        <div class="input-group mgb-20px">
+            <div class="input-group-prepend">
+                <div class="input-group-text">
+                    <div class="custom-control custom-checkbox">
+                        <input type="checkbox" class="custom-control-input" id="customCheck10" checked>
+                        <label class="custom-control-label" for="customCheck10"></label>
+                    </div>
+                </div>
+            </div>
+            <input type="text" class="form-control" aria-label="Text input with checkbox">
+        </div>
+
+        <div class="input-group mgb-20px">
+            <button class="btn btn-outline-light dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</button>
+            <div class="dropdown-menu tx-13">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item" href="#">Another action</a>
+                <a class="dropdown-item" href="#">Something else here</a>
+                <div role="separator" class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Separated link</a>
+            </div>
+            <input type="text" class="form-control" aria-label="Text input with dropdown button">
+        </div>
+    </form>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code3" role="tabpanel" aria-labelledby="js-tab3">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-sm-12 mb-3">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="sub-title">Form controls - Rounded</div>
+                            <div class="right-side btn-group">
+                                <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a>
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="design">
+                                <form>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlInput1">Email address</label>
+                                        <input type="email" class="form-control form-control-round" id="exampleFormControlInput1" placeholder="name@example.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleDesabledFormControlInput1">Disabled Input</label>
+                                        <input type="text" class="form-control form-control-round" id="exampleDesabledFormControlInput1" placeholder="Input Disabled" disabled>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlSelect1">Example select</label>
+                                        <select class="form-control form-control-round" id="exampleFormControlSelect1">
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                      </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlSelect2">Example multiple select</label>
+                                        <select multiple class="form-control form-control-round" id="exampleFormControlSelect2">
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                      </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleFormControlTextarea1">Example textarea</label>
+                                        <textarea class="form-control form-control-round" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleDesabledFormControlTextarea1">Disabled textarea</label>
+                                        <textarea class="form-control form-control-round" id="exampleDesabledFormControlTextarea1" rows="3" disabled></textarea>
+                                    </div>
+
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Checkbox</div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <div class="custom-control custom-checkbox custom-checkbox-round">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck5">
+                                                <label class="custom-control-label" for="customCheck5">Custom Round checkbox</label>
+                                            </div>
+                                            <div class="custom-control custom-checkbox custom-checkbox-round">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck6" disabled="">
+                                                <label class="custom-control-label" for="customCheck6">Custom Round checkbox (disabled)</label>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="custom-control custom-checkbox custom-checkbox-round">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck7" checked="">
+                                                <label class="custom-control-label" for="customCheck7">Custom Round checkbox (checked)</label>
+                                            </div>
+                                            <div class="custom-control custom-checkbox custom-checkbox-round">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck8" checked="" disabled="">
+                                                <label class="custom-control-label" for="customCheck8">Custom Round checkbox (checked disabled)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Radio Buttons</div>
+                                    </div>
+                                    <div class="d-flex  justify-content-between">
+                                        <div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio5" name="customRadio" class="custom-control-input" checked="">
+                                                <label class="custom-control-label" for="customRadio5">Custom radio</label>
+                                            </div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio6" name="customRadio" class="custom-control-input">
+                                                <label class="custom-control-label" for="customRadio6">Custom radio</label>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio7" name="customRadio2" class="custom-control-input" checked="" disabled="">
+                                                <label class="custom-control-label" for="customRadio7">Custom radio (disabled)</label>
+                                            </div>
+                                            <div class="custom-control custom-radio">
+                                                <input type="radio" id="customRadio8" name="customRadio2" class="custom-control-input" disabled="">
+                                                <label class="custom-control-label" for="customRadio8">Custom radio (disabled)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex mt-4 mb-4 thin-border">
+                                        <div class="section-title">Input Groups</div>
+                                    </div>
+
+                                    <div class="input-group input-group-round mgb-20px">
+                                        <span class="input-group-text bg-b" id="basic-addon1">@</span>
+                                        <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                                    </div>
+
+                                    <div class="input-group input-group-round mgb-20px">
+                                        <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+                                        <span class="input-group-text bg-b" id="basic-addon2">@example.com</span>
+                                    </div>
+
+                                    <div class="input-group input-group-round mgb-20px">
+                                        <span class="input-group-text bg-b">$</span>
+                                        <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+                                        <span class="input-group-text bg-b">.00</span>
+                                    </div>
+
+                                    <div class="input-group input-group-round mgb-20px">
+                                        <div class="input-group-text">
+                                            <div class="custom-control custom-checkbox custom-checkbox-round">
+                                                <input type="checkbox" class="custom-control-input" id="customCheck11" checked>
+                                                <label class="custom-control-label" for="customCheck11"></label>
+                                            </div>
+                                        </div>
+                                        <input type="text" class="form-control" aria-label="Text input with checkbox">
+                                    </div>
+
+                                    <div class="input-group input-group-round mgb-20px">
+                                        <button class="btn btn-outline-light dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</button>
+                                        <div class="dropdown-menu tx-13">
+                                            <a class="dropdown-item" href="#">Action</a>
+                                            <a class="dropdown-item" href="#">Another action</a>
+                                            <a class="dropdown-item" href="#">Something else here</a>
+                                            <div role="separator" class="dropdown-divider"></div>
+                                            <a class="dropdown-item" href="#">Separated link</a>
+                                        </div>
+                                        <input type="text" class="form-control" aria-label="Text input with dropdown button">
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="code d-none p-1">
+                                <ul class="nav nav-tabs line-tabs" role="tablist">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" data-toggle="tab" href="#html-code4" role="tab" aria-controls="html" aria-selected="true">Html Code</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" data-toggle="tab" href="#js-code4" role="tab" aria-controls="js" aria-selected="false">Js Code</a>
+                                    </li>
+                                </ul>
+                                <div class="tab-content pb-4">
+                                    <div class="tab-pane fade show active" id="html-code4" role="tabpanel" aria-labelledby="html-tab4">
+                                        <pre class="language-markup">
+<code><script type="text/plain">
+    <form>
+        <div class="form-group">
+            <label for="exampleFormControlInput1">Email address</label>
+            <input type="email" class="form-control form-control-round" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        <div class="form-group">
+            <label for="exampleDesabledFormControlInput1">Disabled Input</label>
+            <input type="text" class="form-control form-control-round" id="exampleDesabledFormControlInput1" placeholder="Input Disabled" disabled>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlSelect1">Example select</label>
+            <select class="form-control form-control-round" id="exampleFormControlSelect1">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlSelect2">Example multiple select</label>
+            <select multiple class="form-control form-control-round" id="exampleFormControlSelect2">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+          </select>
+        </div>
+        <div class="form-group">
+            <label for="exampleFormControlTextarea1">Example textarea</label>
+            <textarea class="form-control form-control-round" id="exampleFormControlTextarea1" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="exampleDesabledFormControlTextarea1">Disabled textarea</label>
+            <textarea class="form-control form-control-round" id="exampleDesabledFormControlTextarea1" rows="3" disabled></textarea>
+        </div>
+
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Checkbox</div>
+        </div>
+
+        <div class="d-flex justify-content-between">
+            <div>
+                <div class="custom-control custom-checkbox custom-checkbox-round">
+                    <input type="checkbox" class="custom-control-input" id="customCheck5">
+                    <label class="custom-control-label" for="customCheck5">Custom Round checkbox</label>
+                </div>
+                <div class="custom-control custom-checkbox custom-checkbox-round">
+                    <input type="checkbox" class="custom-control-input" id="customCheck6" disabled="">
+                    <label class="custom-control-label" for="customCheck6">Custom Round checkbox (disabled)</label>
+                </div>
+            </div>
+            <div>
+                <div class="custom-control custom-checkbox custom-checkbox-round">
+                    <input type="checkbox" class="custom-control-input" id="customCheck7" checked="">
+                    <label class="custom-control-label" for="customCheck7">Custom Round checkbox (checked)</label>
+                </div>
+                <div class="custom-control custom-checkbox custom-checkbox-round">
+                    <input type="checkbox" class="custom-control-input" id="customCheck8" checked="" disabled="">
+                    <label class="custom-control-label" for="customCheck8">Custom Round checkbox (checked disabled)</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Radio Buttons</div>
+        </div>
+        <div class="d-flex  justify-content-between">
+            <div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio5" name="customRadio" class="custom-control-input" checked="">
+                    <label class="custom-control-label" for="customRadio5">Custom radio</label>
+                </div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio6" name="customRadio" class="custom-control-input">
+                    <label class="custom-control-label" for="customRadio6">Custom radio</label>
+                </div>
+            </div>
+            <div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio7" name="customRadio2" class="custom-control-input" checked="" disabled="">
+                    <label class="custom-control-label" for="customRadio7">Custom radio (disabled)</label>
+                </div>
+                <div class="custom-control custom-radio">
+                    <input type="radio" id="customRadio8" name="customRadio2" class="custom-control-input" disabled="">
+                    <label class="custom-control-label" for="customRadio8">Custom radio (disabled)</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex mt-4 mb-4 thin-border">
+            <div class="section-title">Input Groups</div>
+        </div>
+
+        <div class="input-group input-group-round mgb-20px">
+            <span class="input-group-text bg-b" id="basic-addon1">@</span>
+            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+        </div>
+
+        <div class="input-group input-group-round mgb-20px">
+            <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+            <span class="input-group-text bg-b" id="basic-addon2">@example.com</span>
+        </div>
+
+        <div class="input-group input-group-round mgb-20px">
+            <span class="input-group-text bg-b">$</span>
+            <input type="text" class="form-control" aria-label="Amount (to the nearest dollar)">
+            <span class="input-group-text bg-b">.00</span>
+        </div>
+
+        <div class="input-group input-group-round mgb-20px">
+            <div class="input-group-text">
+                <div class="custom-control custom-checkbox custom-checkbox-round">
+                    <input type="checkbox" class="custom-control-input" id="customCheck11" checked>
+                    <label class="custom-control-label" for="customCheck11"></label>
+                </div>
+            </div>
+            <input type="text" class="form-control" aria-label="Text input with checkbox">
+        </div>
+
+        <div class="input-group input-group-round mgb-20px">
+            <button class="btn btn-outline-light dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</button>
+            <div class="dropdown-menu tx-13">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item" href="#">Another action</a>
+                <a class="dropdown-item" href="#">Something else here</a>
+                <div role="separator" class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Separated link</a>
+            </div>
+            <input type="text" class="form-control" aria-label="Text input with dropdown button">
+        </div>
+    </form>
+</script></code>
+                                        </pre>
+                                    </div>
+                                    <div class="tab-pane fade" id="js-code4" role="tabpanel" aria-labelledby="js-tab4">
+                                        <pre class="language-js">
+<code><script type="text/plain">
+    // no js
+    
+</script></code>
+                                        </pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- content container ended -->
+    </main>
+    <!-- main ended -->
+
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/plugins/prism/prism.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+</body>
+
+</html>

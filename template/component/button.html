@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>MGG Dashboard</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/prism/prism.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <link rel="stylesheet" type="text/css" href="button.css">
+</head>
+
+<body class="font-1">
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="d-flex justify-content-between">
+                <div class="p-2 d-flex">
+                    <div class="page-title">Buttons</div>
+
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="#">Components</a></li>
+                            <li class="breadcrumb-item active">Buttons</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="p-2">
+                    <button class="btn btn-sm btn-white btn-uppercase"><i data-feather="printer"></i> Print</button>
+                </div>
+            </div>
+            <hr>
+            <!-- start from here -->
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Basic Buttons</div>
+                            <div class="right-side btn-group">
+                                <!-- <a href="#" class="show-code" data-toggle="tooltip" title="View Code" data-original-title="View code">
+                                    <i data-feather="code"></i>
+                                </a> -->
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase m-3">Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase m-3">Secondary</button>
+                                    <button type="button" class="btn btn-success btn-uppercase m-3">Success</button>
+                                    <button type="button" class="btn btn-danger btn-uppercase m-3">Danger</button>
+                                    <button type="button" class="btn btn-warning btn-uppercase m-3">Warning</button>
+                                    <button type="button" class="btn btn-info btn-uppercase m-3">Info</button>
+                                    <button type="button" class="btn btn-light btn-uppercase m-3">Light</button>
+                                    <button type="button" class="btn btn-dark btn-uppercase m-3">Dark</button>
+                                    <button type="button" class="btn btn-link">Link</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-primary btn-uppercase m-3">Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase m-3">Secondary</button>
+    <button type="button" class="btn btn-success btn-uppercase m-3">Success</button>
+    <button type="button" class="btn btn-danger btn-uppercase m-3">Danger</button>
+    <button type="button" class="btn btn-warning btn-uppercase m-3">Warning</button>
+    <button type="button" class="btn btn-info btn-uppercase m-3">Info</button>
+    <button type="button" class="btn btn-light btn-uppercase m-3">Light</button>
+    <button type="button" class="btn btn-dark btn-uppercase m-3">Dark</button>
+    <button type="button" class="btn btn-link">Link</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Large Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-lg btn-primary btn-uppercase m-3">Primary</button>
+                                    <button type="button" class="btn btn-lg btn-secondary btn-uppercase m-3">Secondary</button>
+                                    <button type="button" class="btn btn-lg btn-success btn-uppercase m-3">Success</button>
+                                    <button type="button" class="btn btn-lg btn-danger btn-uppercase m-3">Danger</button>
+                                    <button type="button" class="btn btn-lg btn-warning btn-uppercase m-3">Warning</button>
+                                    <button type="button" class="btn btn-lg btn-info btn-uppercase m-3">Info</button>
+                                    <button type="button" class="btn btn-lg btn-light btn-uppercase m-3">Light</button>
+                                    <button type="button" class="btn btn-lg btn-dark btn-uppercase m-3">Dark</button>
+                                    <button type="button" class="btn btn-lg btn-link">Link</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-lg btn-primary btn-uppercase m-3">Primary</button>
+    <button type="button" class="btn btn-lg btn-secondary btn-uppercase m-3">Secondary</button>
+    <button type="button" class="btn btn-lg btn-success btn-uppercase m-3">Success</button>
+    <button type="button" class="btn btn-lg btn-danger btn-uppercase m-3">Danger</button>
+    <button type="button" class="btn btn-lg btn-warning btn-uppercase m-3">Warning</button>
+    <button type="button" class="btn btn-lg btn-info btn-uppercase m-3">Info</button>
+    <button type="button" class="btn btn-lg btn-light btn-uppercase m-3">Light</button>
+    <button type="button" class="btn btn-lg btn-dark btn-uppercase m-3">Dark</button>
+    <button type="button" class="btn btn-lg btn-link">Link</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Small Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-sm btn-primary btn-uppercase m-3">Primary</button>
+                                    <button type="button" class="btn btn-sm btn-secondary btn-uppercase m-3">Secondary</button>
+                                    <button type="button" class="btn btn-sm btn-success btn-uppercase m-3">Success</button>
+                                    <button type="button" class="btn btn-sm btn-danger btn-uppercase m-3">Danger</button>
+                                    <button type="button" class="btn btn-sm btn-warning btn-uppercase m-3">Warning</button>
+                                    <button type="button" class="btn btn-sm btn-info btn-uppercase m-3">Info</button>
+                                    <button type="button" class="btn btn-sm btn-light btn-uppercase m-3">Light</button>
+                                    <button type="button" class="btn btn-sm btn-dark btn-uppercase m-3">Dark</button>
+                                    <button type="button" class="btn btn-sm btn-link">Link</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-sm btn-primary btn-uppercase m-3">Primary</button>
+    <button type="button" class="btn btn-sm btn-secondary btn-uppercase m-3">Secondary</button>
+    <button type="button" class="btn btn-sm btn-success btn-uppercase m-3">Success</button>
+    <button type="button" class="btn btn-sm btn-danger btn-uppercase m-3">Danger</button>
+    <button type="button" class="btn btn-sm btn-warning btn-uppercase m-3">Warning</button>
+    <button type="button" class="btn btn-sm btn-info btn-uppercase m-3">Info</button>
+    <button type="button" class="btn btn-sm btn-light btn-uppercase m-3">Light</button>
+    <button type="button" class="btn btn-sm btn-dark btn-uppercase m-3">Dark</button>
+    <button type="button" class="btn btn-sm btn-link">Link</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Outline Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-outline btn-primary btn-uppercase m-3">Primary</button>
+                                    <button type="button" class="btn btn-outline btn-secondary btn-uppercase m-3">Secondary</button>
+                                    <button type="button" class="btn btn-outline btn-success btn-uppercase m-3">Success</button>
+                                    <button type="button" class="btn btn-outline btn-danger btn-uppercase m-3">Danger</button>
+                                    <button type="button" class="btn btn-outline btn-warning btn-uppercase m-3">Warning</button>
+                                    <button type="button" class="btn btn-outline btn-info btn-uppercase m-3">Info</button>
+                                    <button type="button" class="btn btn-outline btn-light btn-uppercase m-3">Light</button>
+                                    <button type="button" class="btn btn-outline btn-dark btn-uppercase m-3">Dark</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-outline btn-primary btn-uppercase m-3">Primary</button>
+    <button type="button" class="btn btn-outline btn-secondary btn-uppercase m-3">Secondary</button>
+    <button type="button" class="btn btn-outline btn-success btn-uppercase m-3">Success</button>
+    <button type="button" class="btn btn-outline btn-danger btn-uppercase m-3">Danger</button>
+    <button type="button" class="btn btn-outline btn-warning btn-uppercase m-3">Warning</button>
+    <button type="button" class="btn btn-outline btn-info btn-uppercase m-3">Info</button>
+    <button type="button" class="btn btn-outline btn-light btn-uppercase m-3">Light</button>
+    <button type="button" class="btn btn-outline btn-dark btn-uppercase m-3">Dark</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Block Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase btn-block">Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase btn-block">Secondary</button>
+                                    <button type="button" class="btn btn-success btn-uppercase btn-block">Success</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-primary btn-uppercase btn-block">Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase btn-block">Secondary</button>
+    <button type="button" class="btn btn-success btn-uppercase btn-block">Success</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Square Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase btn-sqr m-3">Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase btn-sqr m-3">Secondary</button>
+                                    <button type="button" class="btn btn-success btn-uppercase btn-sqr m-3">Success</button>
+                                    <button type="button" class="btn btn-danger btn-uppercase btn-sqr m-3">Danger</button>
+                                    <button type="button" class="btn btn-warning btn-uppercase btn-sqr m-3">Warning</button>
+                                    <button type="button" class="btn btn-info btn-uppercase btn-sqr m-3">Info</button>
+                                    <button type="button" class="btn btn-light btn-uppercase btn-sqr m-3">Light</button>
+                                    <button type="button" class="btn btn-dark btn-uppercase btn-sqr m-3">Dark</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-primary btn-uppercase btn-sqr m-3">Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase btn-sqr m-3">Secondary</button>
+    <button type="button" class="btn btn-success btn-uppercase btn-sqr m-3">Success</button>
+    <button type="button" class="btn btn-danger btn-uppercase btn-sqr m-3">Danger</button>
+    <button type="button" class="btn btn-warning btn-uppercase btn-sqr m-3">Warning</button>
+    <button type="button" class="btn btn-info btn-uppercase btn-sqr m-3">Info</button>
+    <button type="button" class="btn btn-light btn-uppercase btn-sqr m-3">Light</button>
+    <button type="button" class="btn btn-dark btn-uppercase btn-sqr m-3">Dark</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Rounded Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase btn-rounded m-3">Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase btn-rounded m-3">Secondary</button>
+                                    <button type="button" class="btn btn-success btn-uppercase btn-rounded m-3">Success</button>
+                                    <button type="button" class="btn btn-danger btn-uppercase btn-rounded m-3">Danger</button>
+                                    <button type="button" class="btn btn-warning btn-uppercase btn-rounded m-3">Warning</button>
+                                    <button type="button" class="btn btn-info btn-uppercase btn-rounded m-3">Info</button>
+                                    <button type="button" class="btn btn-light btn-uppercase btn-rounded m-3">Light</button>
+                                    <button type="button" class="btn btn-dark btn-uppercase btn-rounded m-3">Dark</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-primary btn-uppercase btn-rounded m-3">Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase btn-rounded m-3">Secondary</button>
+    <button type="button" class="btn btn-success btn-uppercase btn-rounded m-3">Success</button>
+    <button type="button" class="btn btn-danger btn-uppercase btn-rounded m-3">Danger</button>
+    <button type="button" class="btn btn-warning btn-uppercase btn-rounded m-3">Warning</button>
+    <button type="button" class="btn btn-info btn-uppercase btn-rounded m-3">Info</button>
+    <button type="button" class="btn btn-light btn-uppercase btn-rounded m-3">Light</button>
+    <button type="button" class="btn btn-dark btn-uppercase btn-rounded m-3">Dark</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Icon Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase m-3"><i data-feather="plus"></i> Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase m-3"><i data-feather="bar-chart-2"></i> Secondary</button>
+                                    <button type="button" class="btn btn-success btn-uppercase m-3"><i data-feather="check-circle"></i> Success</button>
+                                    <button type="button" class="btn btn-danger btn-uppercase m-3"><i data-feather="trash-2"></i> Danger</button>
+                                    <button type="button" class="btn btn-warning btn-uppercase m-3"><i data-feather="alert-circle"></i> Warning</button>
+                                    <button type="button" class="btn btn-info btn-uppercase m-3"><i data-feather="info"></i> Info</button>
+                                    <button type="button" class="btn btn-light btn-uppercase m-3"><i data-feather="map-pin"></i> Light</button>
+                                    <button type="button" class="btn btn-dark btn-uppercase m-3"><i data-feather="calendar"></i> Dark</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    //HTML
+    <button type="button" class="btn btn-primary btn-uppercase m-3"><i data-feather="plus"></i> Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase m-3"><i data-feather="bar-chart-2"></i> Secondary</button>
+    <button type="button" class="btn btn-success btn-uppercase m-3"><i data-feather="check-circle"></i> Success</button>
+    <button type="button" class="btn btn-danger btn-uppercase m-3"><i data-feather="trash-2"></i> Danger</button>
+    <button type="button" class="btn btn-warning btn-uppercase m-3"><i data-feather="alert-circle"></i> Warning</button>
+    <button type="button" class="btn btn-info btn-uppercase m-3"><i data-feather="info"></i> Info</button>
+    <button type="button" class="btn btn-light btn-uppercase m-3"><i data-feather="map-pin"></i> Light</button>
+    <button type="button" class="btn btn-dark btn-uppercase m-3"><i data-feather="calendar"></i> Dark</button>
+    
+    //js
+    feather.replace();
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Only Icon Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-uppercase m-3"><i data-feather="plus"></i></button>
+                                    <button type="button" class="btn btn-secondary btn-uppercase m-3"><i data-feather="bar-chart-2"></i></button>
+                                    <button type="button" class="btn btn-success btn-uppercase m-3"><i data-feather="check-circle"></i></button>
+                                    <button type="button" class="btn btn-danger btn-uppercase m-3"><i data-feather="trash-2"></i></button>
+                                    <button type="button" class="btn btn-warning btn-uppercase m-3"><i data-feather="alert-circle"></i></button>
+                                    <button type="button" class="btn btn-info btn-uppercase m-3"><i data-feather="info"></i></button>
+                                    <button type="button" class="btn btn-light btn-uppercase m-3"><i data-feather="map-pin"></i></button>
+                                    <button type="button" class="btn btn-dark btn-uppercase m-3"><i data-feather="calendar"></i></button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    //HTML
+    <button type="button" class="btn btn-primary btn-uppercase m-3"><i data-feather="plus"></i> Primary</button>
+    <button type="button" class="btn btn-secondary btn-uppercase m-3"><i data-feather="bar-chart-2"></i></button>
+    <button type="button" class="btn btn-success btn-uppercase m-3"><i data-feather="check-circle"></i></button>
+    <button type="button" class="btn btn-danger btn-uppercase m-3"><i data-feather="trash-2"></i></button>
+    <button type="button" class="btn btn-warning btn-uppercase m-3"><i data-feather="alert-circle"></i></button>
+    <button type="button" class="btn btn-info btn-uppercase m-3"><i data-feather="info"></i></button>
+    <button type="button" class="btn btn-light btn-uppercase m-3"><i data-feather="map-pin"></i></button>
+    <button type="button" class="btn btn-dark btn-uppercase m-3"><i data-feather="calendar"></i></button>
+
+    //js
+    feather.replace();
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card mb-3">
+                        <div class="card-header d-flex justify-content-between">
+                            <div class="card-title">Gradient Buttons</div>
+                            <div class="right-side btn-group">
+                                <div class="more">
+                                    <a href="#" data-toggle="dropdown" data-toggle="tooltip" title="More Action" data-original-title="More Action">
+                                        <i data-feather="more-horizontal"></i>
+                                    </a>
+                                    <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim">
+                                        <a class="dropdown-item" href="#">Action</a>
+                                        <a class="dropdown-item" href="#">Another action</a>
+                                        <a class="dropdown-item" href="#">Something else here</a>
+                                        <div class="dropdown-divider"></div>
+                                        <a class="dropdown-item" href="#">Seperated</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="example">
+                                <p>
+                                    <button type="button" class="btn btn-primary btn-grad btn-uppercase m-3">Primary</button>
+                                    <button type="button" class="btn btn-secondary btn-grad btn-uppercase m-3">Secondary</button>
+                                    <button type="button" class="btn btn-success btn-grad btn-uppercase m-3">Success</button>
+                                    <button type="button" class="btn btn-danger btn-grad btn-uppercase m-3">Danger</button>
+                                    <button type="button" class="btn btn-warning btn-grad btn-uppercase m-3">Warning</button>
+                                    <button type="button" class="btn btn-info btn-grad btn-uppercase m-3">Info</button>
+                                    <button type="button" class="btn btn-light btn-grad btn-uppercase m-3">Light</button>
+                                    <button type="button" class="btn btn-dark btn-grad btn-uppercase m-3">Dark</button>
+                                </p>
+                            </div>
+
+                            <div class="code">
+                                <pre class="language-markup">
+<code><script type="text/plain">
+    <button type="button" class="btn btn-primary btn-grad btn-uppercase m-3">Primary</button>
+    <button type="button" class="btn btn-secondary btn-grad btn-uppercase m-3">Secondary</button>
+    <button type="button" class="btn btn-success btn-grad btn-uppercase m-3">Success</button>
+    <button type="button" class="btn btn-danger btn-grad btn-uppercase m-3">Danger</button>
+    <button type="button" class="btn btn-warning btn-grad btn-uppercase m-3">Warning</button>
+    <button type="button" class="btn btn-info btn-grad btn-uppercase m-3">Info</button>
+    <button type="button" class="btn btn-light btn-grad btn-uppercase m-3">Light</button>
+    <button type="button" class="btn btn-dark btn-grad btn-uppercase m-3">Dark</button>
+
+</script></code>
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- content container ended -->
+    </main>
+    <!-- main ended -->
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/plugins/prism/prism.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+
+    <!-- page lavel js -->
+</body>
+
+</html>

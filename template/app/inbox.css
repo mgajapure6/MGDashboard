@@ -1,0 +1,425 @@
+body {
+    margin: 0;
+    height: 100%;
+}
+
+.inbox-content {
+    height: calc(100vh - 62px);
+    display: grid;
+    grid-template-rows: 60px 1fr;
+}
+
+.inbox-content-header .navbar {
+    height: 60px;
+    border-bottom: 1px solid rgb(235, 235, 235);
+}
+
+.bg-light {
+    background-color: #ffffff!important;
+    box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.05), 0 3px 3px 0 rgba(0, 0, 0, 0.05);
+}
+
+.inbox-head-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+}
+
+.p-name {
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: rgb(32, 32, 32);
+    margin: 0;
+    font-size: .9rem;
+    margin-top: 5px;
+}
+
+.p-desc {
+    flex: 1;
+    opacity: 0.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin: 0;
+    color: rgb(53, 53, 53);
+}
+
+.btn-toolbar a {
+    padding: 0 6px;
+    color: #5f5f5f;
+}
+
+svg {
+    width: 18px;
+}
+
+.nav-sidebar {
+    flex-direction: column;
+}
+
+.nav-sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    color: #1b2e4b;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.nav-sidebar .nav-link svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.3px;
+    margin-right: 12px;
+    color: #5f5f5f;
+    /* fill: rgba(27, 46, 75, 0.06); */
+}
+
+.nav-sidebar .nav-link .badge {
+    margin-left: auto;
+    color: #75787a;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.nav-sidebar .nav-link:hover {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+}
+
+.nav-sidebar .nav-link:hover .badge,
+.nav-sidebar .nav-link:hover svg {
+    color: #fff;
+}
+
+.nav-sidebar .nav-link.active {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+
+.nav-sidebar .nav-link.active .badge,
+.nav-sidebar .nav-link.active svg {
+    color: #fff;
+}
+
+.mail-list-body p {
+    margin: 0;
+}
+
+.folder.feather {
+    width: 12px !important;
+    fill: #0003ef;
+    color: #0003ef !important;
+}
+
+span.circle {
+    border-radius: 100%;
+    height: 12px;
+    width: 12px;
+    margin-right: 12px;
+    box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.19), 0 6px 3px 0 rgba(0, 0, 0, 0.23);
+}
+
+span.circle.blue {
+    background-color: #0003ef !important;
+}
+
+span.circle.red {
+    background-color: #ef0000 !important;
+}
+
+span.circle.green {
+    background-color: #01b619 !important;
+}
+
+span.circle.yellow {
+    background-color: #c7c401 !important;
+}
+
+.mail-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    margin-right: .5rem;
+}
+
+.mail-sub {
+    font-size: .9rem;
+    font-weight: 500;
+    color: #5f5f5f;
+}
+
+.mail-from {
+    font-size: .8rem;
+    color: #5f5f5f;
+    opacity: .7;
+}
+
+.mail-time {
+    font-size: .8rem;
+    color: #5f5f5f;
+    opacity: .7;
+    margin-left: 10px;
+}
+
+.mail-detail {
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #737373;
+    margin-top: 8px !important;
+}
+
+.wrap-text-ellipsis {
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.white-space-nowrap {
+    white-space: nowrap;
+}
+
+.mail-item {
+    padding: 1rem !important;
+    border-bottom: 1px solid #eaecf4;
+    border-width: thin;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.divider {
+    height: 1px;
+    margin: .5rem 0;
+    overflow: hidden;
+    border-top: 1px solid #eaecf4;
+}
+
+.mail-item.active {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    border-color: rgba(0, 61, 255, 1);
+    border-radius: 15px;
+}
+
+.mail-item.active .mail-img {
+    -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+}
+
+.mail-item.active .mail-sub {
+    color: #fff;
+}
+
+.mail-item.active .mail-from {
+    color: #fff;
+}
+
+.mail-item.active .mail-time {
+    color: #fff;
+}
+
+.mail-item.active .mail-detail {
+    color: #fff;
+}
+
+.mail-list-header .nav-top,
+.mail-list-header .nav-bottom {
+    height: 30px !important;
+    padding: 0.2rem 1rem !important;
+    align-items: center;
+    align-content: center;
+}
+
+.mail-list-header .nav-bottom {
+    flex-wrap: nowrap;
+}
+
+.mail-list-header .nav-top {
+    border-bottom: 1px solid rgba(232, 232, 232, 0.28) !important;
+}
+
+.mail-list-header .nav-top h6,
+.mail-list-header .nav-bottom p {
+    margin: 0;
+}
+
+.mail-search-control {
+    border: 0;
+    font-size: .86rem;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 28px;
+}
+
+.mail-search-control:focus,
+.mail-search-control:hover {
+    border: 0;
+    border-color: transparent;
+    border-width: 0;
+    box-shadow: none;
+    outline: none;
+}
+
+.mail-short {
+    font-size: .8rem;
+}
+
+.mail-search-icon {
+    width: 14px;
+}
+
+.mail-short-icon {
+    width: 14px;
+}
+
+.mail-time svg {
+    width: 14px;
+}
+
+p {
+    margin: 0;
+}
+
+.btn-toolbar {
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.mail-detail-content-header .mail-time {
+    margin-right: 6px;
+    margin-top: 1px;
+}
+
+.mail-detail-content-body h1 {
+    font-size: 1.5rem;
+}
+
+.mail-detail-content-body h2 {
+    font-size: 1.3rem;
+}
+
+.mail-detail-content-body h3 {
+    font-size: 1rem;
+}
+
+.mail-detail-content-body p {
+    margin-bottom: .8rem;
+}
+
+.content-container {
+    padding: 0.1rem;
+}
+
+.pd-4px {
+    padding: 4px !important;
+}
+
+.flex-nowrap {
+    flex-wrap: nowrap;
+}
+
+.mail-list-wrapper {
+    padding: .7rem;
+}
+
+.mail-menu-toggle {
+    display: none;
+    padding: 1.2rem;
+    height: 60px;
+    border-width: thin;
+    border-bottom: 1px solid rgb(235, 235, 235);
+    border-right: 1px solid rgba(235, 235, 235, 0.33);
+}
+
+.mail-menu-toggle svg {
+    width: 20px;
+    height: 20px;
+    color: #5f5f5f;
+}
+
+.page-overlay {
+    overflow: hidden;
+}
+
+.page-overlay .page-backdrop {
+    opacity: 1;
+    visibility: visible;
+}
+
+.page-backdrop {
+    position: fixed;
+    top: 62.5px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(34, 45, 125, 0.7);
+    opacity: 0;
+    z-index: 700;
+    visibility: hidden;
+}
+
+@media (max-width: 991.5px) {
+    .detail-offcanvas-collapse {
+        position: fixed;
+        top: 62.5px;
+        bottom: 0;
+        right: 0rem;
+        width: 100%;
+        overflow-y: auto;
+        background-color: #f0f8ff;
+        transition: -webkit-transform .2s ease-in-out;
+        transition: transform .2s ease-in-out;
+        transition: transform .2s ease-in-out, -webkit-transform .2s ease-in-out;
+        -webkit-transform: translateX(100%);
+        transform: translateX(100%);
+        z-index: 800;
+    }
+    .detail-offcanvas-collapse.open {
+        -webkit-transform: translateX(-1rem);
+        transform: translateX(-1rem);
+        width: 75%;
+        right: -1rem;
+        /* Account for horizontal padding on navbar */
+    }
+}
+
+@media (max-width: 767.5px) {
+    .mail-menu-toggle {
+        display: block;
+    }
+    .mail-menu-offcanvas-collapse {
+        position: fixed;
+        top: 62.5px;
+        bottom: 0;
+        left: 0rem;
+        width: 100%;
+        overflow-y: auto;
+        background-color: #f0f8ff;
+        transition: -webkit-transform .2s ease-in-out;
+        transition: transform .2s ease-in-out;
+        transition: transform .2s ease-in-out, -webkit-transform .2s ease-in-out;
+        -webkit-transform: translateX(-100%);
+        transform: translateX(-100%);
+        z-index: 800;
+    }
+    .mail-menu-offcanvas-collapse.open {
+        -webkit-transform: translateX(-1rem);
+        transform: translateX(-1rem);
+        width: 45%;
+        left: 1rem;
+        /* Account for horizontal padding on navbar */
+    }
+}

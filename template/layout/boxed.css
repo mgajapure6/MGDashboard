@@ -1,0 +1,24 @@
+body {
+    padding: 0 3rem !important;
+}
+
+.boxed .mgg-main-content {
+    box-shadow: 2px 3px 8px 0px rgba(0, 0, 0, 0.12);
+}
+
+.boxed .content-container {
+    padding: 0 !important;
+}
+
+.boxed .mgg-sidebar {
+    left: 3rem !important;
+}
+
+@media (max-width: 991.5px) {
+    .boxed .mgg-sidebar {
+        left: 3rem !important;
+    }
+    .boxed .mgg-sidebar-body {
+        margin-left: 3.8rem;
+    }
+}

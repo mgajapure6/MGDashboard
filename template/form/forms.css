@@ -1,0 +1,107 @@
+.sub-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #4e5b72;
+    text-shadow: 0px 2px 6px #3624d026;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: .25rem .5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #073059;
+    background-color: #fdfeff;
+    background-clip: padding-box;
+    border: 1px solid #d6d6e5;
+    border-radius: 0;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.form-control-sqr {
+    border-radius: 0;
+    padding: .25rem .5rem;
+}
+
+.form-control-round {
+    border-radius: 20px;
+    padding: .25rem .8rem;
+}
+
+.form-control:focus,
+.custom-checkbox .custom-control-input:checked~.custom-control-label::before,
+.custom-radio .custom-control-input:checked~.custom-control-label::before {
+    color: #073059;
+    background-color: #fff;
+    border-color: #005bfe;
+    outline: 0;
+    box-shadow: 2px 3px 6px 0 rgba(10, 0, 167, 0.24);
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+    background-color: #dfdfff;
+    opacity: 1;
+    border-color: #c1bcff;
+}
+
+select.form-control:not([size]):not([multiple]) {
+    height: 34px;
+}
+
+.custom-control-input:active~.custom-control-label::before {
+    color: #fff;
+    background-color: #a894ff;
+}
+
+.custom-checkbox .custom-control-label::before {
+    border-radius: 0;
+}
+
+.custom-checkbox .custom-control-input:checked~.custom-control-label::before {
+    background-color: #2b22ff;
+}
+
+.custom-checkbox .custom-control-input:disabled:checked~.custom-control-label::before {
+    background-color: rgba(71, 53, 255, 0.5);
+}
+
+.custom-checkbox.custom-checkbox-round .custom-control-label::before {
+    border-radius: 20px;
+}
+
+.custom-radio .custom-control-input:checked~.custom-control-label::before {
+    background-color: #2b22ff;
+}
+
+.custom-radio .custom-control-input:disabled:checked~.custom-control-label::before {
+    background-color: rgb(163, 154, 255);
+}
+
+.custom-switch {
+    padding-left: 2.25rem;
+}
+
+.input-group>*,
+.input-group>*>*,
+.input-group>*>*>* {
+    border-radius: 0;
+}
+
+.bg-b {
+    background-color: #2b22ff;
+    color: #fff;
+    border: 0;
+    box-shadow: 0px 4px 8px 0px rgba(10, 0, 167, 0.24);
+}
+
+.input-group-round>*:first-child {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.input-group-round>*:last-child {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}

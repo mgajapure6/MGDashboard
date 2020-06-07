@@ -1,0 +1,195 @@
+.card-body .example {
+    border: 1px solid #e2e2e2;
+    padding: 1rem;
+}
+
+.card-body .example p {
+    margin: 0;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #0b1dfc;
+    border-color: transparent;
+}
+
+.btn-secondary {
+    color: #fff;
+    background-color: #333637;
+    border-color: transparent;
+}
+
+.btn-success {
+    color: #fff;
+    background-color: #19af07;
+    border-color: transparent;
+}
+
+.btn-danger {
+    color: #fff;
+    background-color: #dd0000;
+    border-color: transparent;
+}
+
+.btn-warning {
+    color: #fff;
+    background-color: #dd8c00;
+    border-color: transparent;
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #0080ac;
+    border-color: transparent;
+}
+
+.btn-light {
+    color: #5f5f5f;
+    background-color: #e3e8ff;
+    border-color: transparent;
+}
+
+.btn-dark {
+    color: #fff;
+    background-color: #01005e;
+    border-color: transparent;
+}
+
+.btn-link {
+    color: #4900f5;
+    background-color: transparent;
+    border-color: transparent;
+    border: 0;
+    box-shadow: none !important;
+}
+
+.btn-outline.btn-primary {
+    color: #0b1dfc;
+    background-color: #fff;
+    border: 2px solid #0b1dfc;
+}
+
+.btn-outline.btn-secondary {
+    color: #333637;
+    background-color: #fff;
+    border: 2px solid #333637;
+}
+
+.btn-outline.btn-success {
+    color: #19af07;
+    background-color: #fff;
+    border: 2px solid #19af07;
+}
+
+.btn-outline.btn-danger {
+    color: #dd0000;
+    background-color: #fff;
+    border: 2px solid #dd0000;
+}
+
+.btn-outline.btn-warning {
+    color: #dd8c00;
+    background-color: #fff;
+    border: 2px solid #dd8c00;
+}
+
+.btn-outline.btn-info {
+    color: #0080ac;
+    background-color: #fff;
+    border: 2px solid #0080ac;
+}
+
+.btn-outline.btn-light {
+    color: #b1bfff;
+    background-color: #fff;
+    border: 2px solid #e3e8ff;
+}
+
+.btn-outline.btn-dark {
+    color: #01005e;
+    background-color: #fff;
+    border: 2px solid #01005e;
+}
+
+.btn svg {
+    margin-right: .3rem;
+    margin-left: .3rem;
+    width: 18px;
+    height: 18px;
+    stroke-width: 2.5px;
+    margin-top: -4px;
+}
+
+.btn-sqr {
+    border-radius: 0 !important;
+}
+
+.btn-rounded {
+    border-radius: 30px !important;
+}
+
+.btn-grad {
+    border: 0;
+}
+
+.btn-grad.btn-primary {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-secondary {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(51, 54, 55, 1) 0%, rgba(132, 132, 138, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-success {
+    color: #fff;
+    background: rgb(25, 175, 7);
+    background: linear-gradient(90deg, rgba(25, 175, 7, 1) 0%, rgba(156, 255, 135, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-danger {
+    color: #fff;
+    background: rgb(221, 0, 0);
+    background: linear-gradient(90deg, rgba(221, 0, 0, 1) 0%, rgba(255, 116, 157, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-warning {
+    color: #fff;
+    background: rgb(221, 140, 0);
+    background: linear-gradient(90deg, rgba(221, 140, 0, 1) 50%, rgba(255, 239, 59, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-info {
+    color: #fff;
+    background: linear-gradient(90deg, rgba(0, 128, 172, 1) 50%, rgba(59, 235, 255, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-light {
+    color: #5f5f5f;
+    background: rgb(227, 232, 255);
+    background: linear-gradient(90deg, rgba(227, 232, 255, 1) 50%, rgba(254, 255, 255, 1) 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-dark {
+    color: #fff;
+    background-color: ;
+    background: #01005e;
+    background: linear-gradient(90deg, #01005e 50%, #5e5bff 100%);
+    border-color: transparent;
+}
+
+.btn-grad.btn-link {
+    color: #4900f5;
+    background-color: transparent;
+    border-color: transparent;
+    border: 0;
+    box-shadow: none !important;
+}

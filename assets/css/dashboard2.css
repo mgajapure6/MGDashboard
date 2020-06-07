@@ -1,0 +1,98 @@
+.cust-icon {
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    line-height: 60px;
+    border-radius: 60px;
+}
+
+.grad1 {
+    box-shadow: 0 1px 7px 3px rgba(33, 38, 192, 0.37), 0 1px 3px 0px rgba(5, 32, 237, 0.35);
+    background: linear-gradient(90deg, rgba(87, 77, 250, 1) 0%, rgba(22, 10, 208, 1) 100%);
+}
+
+.grad2 {
+    box-shadow: 0 1px 7px 3px rgba(218, 67, 231, 0.37), 0 1px 3px 0px rgba(240, 85, 24, 0.35);
+    background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 100%);
+}
+
+.grad3 {
+    box-shadow: 0 1px 7px 3px rgba(215, 231, 67, 0.37), 0 1px 3px 0px rgba(60, 240, 24, 0.35);
+    background: linear-gradient(90deg, rgba(255, 235, 8, 1) 0%, rgba(53, 255, 20, 1) 100%);
+}
+
+.grad4 {
+    box-shadow: 0 1px 7px 3px rgba(231, 67, 195, 0.37), 0 1px 3px 0px rgba(230, 67, 3, 0.35);
+    background: -webkit-linear-gradient(to right, #ee0979, #ff6a00);
+    background: linear-gradient(to right, #ee0979, #ff6a00);
+}
+
+.grad5 {
+    box-shadow: 0 1px 7px 3px rgba(255, 21, 165, 0.37), 0 1px 3px 0px rgba(62, 44, 226, 0.35);
+    background: -webkit-linear-gradient(to right, #ff00cc, #333399);
+    background: linear-gradient(to right, #ff00cc, #333399);
+}
+
+.cust-icon svg {
+    width: 30px;
+    height: 30px;
+    color: #fff;
+}
+
+.cust-title {
+    padding-top: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #5f5f5f;
+}
+
+.cust-num {
+    font-size: 30px;
+    font-weight: 900;
+    color: #5f5f5f;
+    text-shadow: 1px 3px 8px #00000029;
+}
+
+.card.blue-card {
+    background: linear-gradient(90deg, rgba(87, 77, 250, 1) 0%, rgba(22, 10, 208, 1) 100%);
+}
+
+.card.blue-card .cust-icon {
+    box-shadow: none;
+    background: none;
+}
+
+.card.blue-card .cust-icon svg {
+    color: #fff;
+}
+
+.card.blue-card .cust-title {
+    color: #ffffff;
+}
+
+.card.blue-card .cust-num {
+    color: #ffffff;
+}
+
+.right-float {
+    position: absolute;
+    right: 20px;
+    top: 16px;
+}
+
+.card.blue-card svg {
+    color: #fff;
+}
+
+.blue-card .right-side .m-submenu-toggle {
+    box-shadow: 0 1px 3px 0 rgba(41, 10, 165, 0.65), 0 1px 3px 0 rgba(26, 2, 124, 0.67);
+}
+
+.btn.btn-sm {
+    border-radius: 15px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.07), 0 1px 3px 0 rgba(0, 0, 0, 0.15);
+}
+
+h6 {
+    margin: 0;
+}

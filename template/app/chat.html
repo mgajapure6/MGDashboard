@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MG Dashboard</title>
+    <!-- required css -->
+    <link rel="stylesheet" type="text/css" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/nanoscroll/nanoscroller.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/plugins/offcanvas/js-offcanvas.css">
+    <link rel="stylesheet" type="text/css" href="../../assets/css/mgg.css">
+
+    <!-- page level css -->
+    <link rel="stylesheet" type="text/css" href="chat.css">
+</head>
+
+<body class="font-1">
+
+    <!-- sidebar navigation started -->
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard</span>
+                                </a>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="airplay"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/datatables.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li> -->
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li> -->
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <!-- sidebar navigation ended -->
+
+    <!-- main started -->
+    <main class="mgg-main-content ht-100v p-0">
+
+        <!-- header started -->
+        <header class="mgg-main-content-header">
+            <div class="header-container justify-content-between">
+                <ul class="header-navigation-left">
+                    <li>
+                        <a href="#" data-toggle="dropdown">QUICK MENU <i data-feather="chevron-down"></i></a>
+                        <div class="dropdown-menu dropdown-menu-left dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Seperated</a>
+                        </div>
+                    </li>
+                </ul>
+                <ul class="header-navigation-right">
+                    <li class="logged-user-dropdown">
+                        <a href="#" data-toggle="dropdown">
+                            <img class="header-user-img" src="../../assets/img/user-avatar.png"> Mayur Gajapure <i data-feather="chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right dropdown-menu-anim" aria-labelledby="dropdownMenuLink">
+                            <a class="dropdown-item" href="#"><i data-feather="user"></i> Profile</a>
+                            <a class="dropdown-item" href="#"><i data-feather="activity"></i> Acivity</a>
+                            <a class="dropdown-item" href="#"><i data-feather="mail"></i> Messages</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#"><i data-feather="pocket"></i> Logout</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header>
+        <!-- header ended -->
+
+        <!-- content container started -->
+        <div class="content-container">
+            <div class="row no-gutters">
+                <div class="col-lg-4">
+                    <div class="content list-offcanvas-collapse">
+                        <div class="content-header chat-list-header bg-light">
+                            <nav class="navbar navbar-light nav nav-pills justify-content-start w-100pc">
+                                <a class="nav-item nav-link active" href="#">Direct Chat</a>
+                                <a class="nav-item nav-link" href="#">Group Chat</a>
+                                <a class="ml-auto" href="#"><i data-feather="more-horizontal"></i></a>
+                            </nav>
+                        </div>
+                        <div class="content-body chat-list-body nano">
+                            <ul class="chat-list left nano-content">
+                                <li class=" active d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                                <li class="d-flex justify-content-start align-items-center chat-item">
+                                    <div class="p-1">
+                                        <img src="../../assets/img/user-avatar.png" alt="Generic placeholder image">
+                                    </div>
+                                    <div class="p-1">
+                                        <a href="#">
+                                            <h5 class="mt-0 mb-1 chat-name">Shaily Nicolas</h5>
+                                            <p class="chat-desc">Cras sit amet nibh libero, in gravida nulla.</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right chat-info">
+                                        <div class="chat-time">12.00</div>
+                                        <div class="chat-badge badge badge-primary">3</div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="content-footer chat-list-footer">
+                            <nav class="navbar navbar-light bg1">
+                                <div class="form-group search-group">
+                                    <i class="input-icon" data-feather="search"></i>
+                                    <input type="text" class="form-control" placeholder="Search....">
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-12 col-sm-12">
+                    <div class="content message">
+                        <div class="content-header message-header">
+                            <nav class="navbar navbar-light bg-light ">
+                                <div class="d-flex align-items-center w-100pc">
+                                    <a href="#" class="list-toggle" data-toggle="list-offcanvas"><i data-feather="chevron-left"></i></a>
+                                    <a class="navbar-brand" href="#">
+                                        <img class="chat-head-img" src="../../assets/img/user-avatar.png">
+                                    </a>
+                                    <div>
+                                        <a href="#">
+                                            <h5 class="p-name">Shaily Nicolas</h5>
+                                            <p class="p-desc">Last seen 11.15 AM</p>
+                                        </a>
+                                    </div>
+                                    <div class="ml-auto p-1 text-right">
+                                        <div class="btn-toolbar">
+                                            <a href="#" class="data"><i data-feather="phone-call"></i></a>
+                                            <a href="#" class="data"><i data-feather="video"></i></a>
+                                            <a href="#" data-toggle="detail-offcanvas"><i data-feather="user"></i></a>
+                                            <a href="#" class="data"><i data-feather="more-horizontal"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                        <div class="content-body message-body nano">
+                            <div class="message-list nano-content">
+                                <div class="chat-divider"> Today</div>
+                                <div class="message me d-flex justify-content-end">
+                                    <p class="message-content">
+                                        In addition, groups and toolbars should be given an explicit label, as most assistive technologies will otherwise not announce them, despite the presence of the correct role attribute. In the examples provided here, we use aria-label, but alternatives
+                                        such as aria-labelledby can also be used.
+                                    </p>
+                                    <small>Today 5.00 pm</small>
+                                </div>
+                                <div class="message other d-flex justify-content-start">
+                                    <a class="navbar-brand" href="#">
+                                        <img class="chat-head-img" src="../../assets/img/user-avatar.png">
+                                    </a>
+                                    <p class="message-content">
+                                        Wrap a series of buttons with .btn in .btn-group. Add on optional JavaScript radio and checkbox style behavior with our buttons plugin.
+                                    </p>
+                                    <small>Today 5.10 pm</small>
+                                </div>
+                                <div class="message me d-flex justify-content-end">
+                                    <p class="message-content">
+                                        In addition, groups and toolbars should be given an explicit label, as most assistive technologies will otherwise not announce them, despite the presence of the correct role attribute. In the examples provided here, we use aria-label, but alternatives
+                                        such as aria-labelledby can also be used.
+                                    </p>
+                                    <small>Today 5.00 pm</small>
+                                </div>
+                                <div class="message other d-flex justify-content-start">
+                                    <a class="navbar-brand" href="#">
+                                        <img class="chat-head-img" src="../../assets/img/user-avatar.png">
+                                    </a>
+                                    <p class="message-content">
+                                        Wrap a series of buttons with .btn in .btn-group. Add on optional JavaScript radio and checkbox style behavior with our buttons plugin.
+                                    </p>
+                                    <small>Today 5.10 pm</small>
+                                </div>
+                                <div class="message other d-flex justify-content-start">
+                                    <a class="navbar-brand" href="#">
+                                        <img class="chat-head-img" src="../../assets/img/user-avatar.png">
+                                    </a>
+                                    <p class="message-content">
+                                        Wrap a series of buttons with .btn in .btn-group.
+                                    </p>
+                                    <small>Today 5.10 pm</small>
+                                </div>
+                                <div class="message me d-flex justify-content-end">
+                                    <p class="message-content">
+                                        In addition, groups and toolbars should be given an explicit label, as most assistive technologies will otherwise not announce them, despite the presence of the correct role attribute. In the examples provided here, we use aria-label, but alternatives
+                                        such as aria-labelledby can also be used.
+                                    </p>
+                                    <small>Today 5.00 pm</small>
+                                </div>
+                                <div class="message other d-flex justify-content-start">
+                                    <a class="navbar-brand" href="#">
+                                        <img class="chat-head-img" src="../../assets/img/user-avatar.png">
+                                    </a>
+                                    <p class="message-content">
+                                        Wrap a series of buttons with .btn in .btn-group. Add on optional JavaScript radio and checkbox style behavior with our buttons plugin.
+                                    </p>
+                                    <small>Today 5.10 pm</small>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="content-footer">
+                            <nav class="navbar navbar-light bg-light chat-typing-nav">
+                                <div class="input-group ">
+                                    <a href="#" class="input-group-text paperclip"><i data-feather="paperclip"></i></a>
+                                    <input type="text" class="form-control" placeholder="Enter message">
+                                    <a href="#" class="input-group-text smile"><i data-feather="smile"></i></a>
+                                    <a href="#" class="input-group-text mic"><i data-feather="mic"></i></a>
+                                    <a href="#" class="input-group-text send"><i data-feather="navigation"></i></a>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-12">
+                    <div class="detail-content bg-light detail-offcanvas-collapse">
+                        <div class="detail-content-header">
+                            <div class="p-4 bg-light">
+                                <img class="user-img m-3" src="../../assets/img/user-avatar.png">
+                                <div class="user-name">Shaily Nicolas </div>
+                                <div class="user-post mb-2">Manager</div>
+                                <nav class="nav nav-pills w-100pc justify-content-center">
+                                    <a class="nav-item nav-link active" href="#">Info</a>
+                                    <a class="nav-item nav-link" href="#">Media</a>
+                                </nav>
+                            </div>
+                        </div>
+                        <div class="detail-content-body nano">
+                            <div class="t-center nano-content">
+
+                                <ul class="list-group p-3">
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Cras justo odio
+                                        <span class="badge badge-primary badge-pill">14</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Dapibus ac facilisis in
+                                        <span class="badge badge-primary badge-pill">2</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Morbi leo risus
+                                        <span class="badge badge-primary badge-pill">1</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Cras justo odio
+                                        <span class="badge badge-primary badge-pill">14</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Dapibus ac facilisis in
+                                        <span class="badge badge-primary badge-pill">2</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Morbi leo risus
+                                        <span class="badge badge-primary badge-pill">1</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Cras justo odio
+                                        <span class="badge badge-primary badge-pill">14</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Dapibus ac facilisis in
+                                        <span class="badge badge-primary badge-pill">2</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Morbi leo risus
+                                        <span class="badge badge-primary badge-pill">1</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Cras justo odio
+                                        <span class="badge badge-primary badge-pill">14</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Dapibus ac facilisis in
+                                        <span class="badge badge-primary badge-pill">2</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Morbi leo risus
+                                        <span class="badge badge-primary badge-pill">1</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- content container ended -->
+
+    </main>
+    <!-- main ended -->
+
+    <div class="page-backdrop"></div>
+
+    <ul class="mgg-sticky-toolbar">
+        <li class="mgg-sticky-toolbar-item" data-original-title="Theme settings">
+            <a href="#right-settings-offcanvas" class="open-setting-offcanvas-link"><i data-feather="settings"></i></a>
+        </li>
+    </ul>
+
+    <!-- right side setting off-canvas -->
+    <aside class="settings-offcanvas js-offcanvas pd-10" data-offcanvas-options='{"modifiers":"right, overlay"}' id="right-settings-offcanvas" role="complementary">
+        <div class="logo">MGG Dashboard</div>
+        <div class="mgt-10px">
+            <div class="title mgb-10px">Select Font Family</div>
+            <a href="#" class="font font-1 mgb-5px active" font-type="font-1">Baloo Paaji 2</a>
+            <a href="#" class="font font-2 mgb-5px" font-type="font-2">Roboto</a>
+            <a href="#" class="font font-3 mgb-5px" font-type="font-3">Other</a>
+        </div>
+    </aside>
+
+    <!-- required js -->
+    <script src="../../assets/js/jquery-3.3.1.min.js"></script>
+    <script src="../../assets/js/popper.min.js"></script>
+    <script src="../../assets/js/bootstrap.min.js"></script>
+    <script src="../../assets/plugins/feather-icons/feather.min.js"></script>
+    <script src="../../assets/plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script src="../../assets/plugins/offcanvas/js-offcanvas.pkgd.js"></script>
+    <script src="../../assets/js/mgg.js"></script>
+    <script>
+        $(function() {
+            'use strict'
+
+            $('[data-toggle="list-offcanvas"]').on('click', function() {
+                $('.list-offcanvas-collapse').toggleClass('open');
+                $('body').toggleClass('page-overlay');
+            })
+
+            $('[data-toggle="detail-offcanvas"]').on('click', function() {
+                //$('.detail-col').toggleClass('d-none');
+                $('.detail-offcanvas-collapse').toggleClass('open');
+                $('body').toggleClass('page-overlay');
+            })
+
+            $('.page-backdrop').click(function() {
+                $('.list-offcanvas-collapse').removeClass('open');
+                $('.detail-offcanvas-collapse').removeClass('open');
+                $('body').removeClass('page-overlay');
+            })
+        })
+    </script>
+</body>
+
+</html>

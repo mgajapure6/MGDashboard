@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="plugins/nanoscroll/nanoscroller.css">
+    <style>
+        .ht-100v {
+            height: 100vh;
+        }
+        
+        svg {
+            vertical-align: middle;
+        }
+        
+        ul,
+        ol {
+            list-style: none;
+            padding: 0;
+        }
+        
+        body {
+            margin: 0;
+            font-size: 0.875rem;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #20049e;
+            text-align: left;
+            background-color: aliceblue;
+        }
+        
+        .show {
+            display: block;
+        }
+        
+        .hide {
+            display: none !important;
+        }
+        
+        .mgg-sidebar {
+            width: 250px;
+            height: 100%;
+            transform: translateX(-100%);
+            display: block;
+            -webkit-transition: all 200ms cubic-bezier(0.215, 0.610, 0.355, 1.000);
+            -moz-transition: all 200ms cubic-bezier(0.215, 0.610, 0.355, 1.000);
+            -o-transition: all 200ms cubic-bezier(0.215, 0.610, 0.355, 1.000);
+            transition: all 200ms cubic-bezier(0.215, 0.610, 0.355, 1.000);
+        }
+        
+        .mgg-sidebar-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            z-index: 1000;
+        }
+        
+        .mgg-sidebar.sm {
+            width: auto;
+        }
+        
+        .mgg-sidebar-header {
+            height: 58px;
+            justify-content: space-between;
+            align-items: center;
+            align-content: center;
+            padding: 1rem;
+            background: #fff;
+            transform: translateX(60px);
+        }
+        
+        .mgg-sidebar-body {
+            background: #fff;
+            box-shadow: 2px 5px 5px 0px rgba(0, 0, 0, 0.12);
+            height: 100%;
+            padding-bottom: 60px;
+        }
+        
+        .mgg-sidebar-body svg {
+            color: #5f5f5f;
+            width: 18px;
+            height: 18px;
+        }
+        
+        .mgg-sidebar-body a {
+            color: #5f5f5f;
+            text-decoration: none !important;
+        }
+        
+        .mgg-sidebar-header svg {
+            width: 22px;
+            height: 22px;
+            fill: darkgrey;
+        }
+        
+        .mgg-sidebar.sm .mgg-sidebar-header {
+            width: 60px;
+            padding: 0;
+            justify-content: center;
+            padding: 0;
+        }
+        
+        .mgg-sidebar.sm .mgg-sidebar-header .sidebar-logo,
+        .mgg-sidebar.sm .mgg-sidebar-body .nav-link span:not(:first-child) {
+            display: none;
+        }
+        
+        .mgg-sidebar.sm.hover .mgg-sidebar-body {
+            width: 250px;
+            display: block;
+        }
+        
+        .mgg-sidebar.sm.hover .mgg-sidebar-body .nav-link span:not(:first-child) {
+            display: table-cell;
+        }
+        
+        .mgg-sidebar.sm.hover .mgg-sidebar-body .nav-link {
+            padding: 0rem 1.35rem;
+        }
+        
+        .mgg-sidebar.sm .mgg-sidebar-body .nav-link {
+            padding: 0rem 1.35rem;
+        }
+        
+        .mgg-sidebar.sm .sidebar-navigation ul ul,
+        .mgg-sidebar.sm .sidebar-navigation ul ul ul {
+            height: 0;
+        }
+        
+        .mgg-sidebar.sm.hover .sidebar-navigation ul ul,
+        .mgg-sidebar.sm .sidebar-navigation ul ul ul {
+            height: auto;
+        }
+        
+        .mgg-main-content-header {
+            background-color: #fff;
+            height: 60px;
+            padding: 0 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-left: 65px;
+            box-shadow: 2px 3px 8px 0px rgba(0, 0, 0, 0.12);
+        }
+        
+        .mgg-main-content-header.hide {
+            top: -60px;
+        }
+        
+        .show-sidebar-overlay {
+            overflow: hidden;
+        }
+        
+        .mgg-sidebar-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(34, 45, 125, 0.7);
+            opacity: 0;
+            z-index: 900;
+            visibility: hidden;
+        }
+        
+        .show-sidebar-overlay .mgg-sidebar-backdrop {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .show-sidebar-overlay .mgg-sidebar {
+            transform: translateX(0);
+        }
+        
+        .show-sidebar-overlay .mgg-sidebar-header {
+            transform: none;
+            border-right-color: transparent;
+        }
+        
+        .toggle-sidebar .feather-x {
+            display: none;
+        }
+        
+        .show-sidebar-overlay .toggle-sidebar .feather-x {
+            display: block;
+        }
+        
+        .show-sidebar-overlay .toggle-sidebar .feather-menu {
+            display: none;
+        }
+        
+        .nano>.nano-pane {
+            background: rgba(24, 24, 47, 0);
+            width: 6px;
+        }
+        
+        .nano>.nano-pane>.nano-slider {
+            background: linear-gradient(0deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+        }
+        
+        .sidebar-navigation {
+            padding: 1rem;
+        }
+        
+        .sidebar-navigation ul li.active>ul {
+            margin-left: 1.9rem;
+        }
+        
+        .sidebar-navigation .nav-link {
+            display: table;
+            width: 100%;
+            white-space: nowrap;
+            line-height: 40px;
+            height: 40px;
+            padding: 0px 15px;
+        }
+        
+        .sidebar-navigation .nav-link .link-icon,
+        .sidebar-navigation .nav-link .link-title,
+        .sidebar-navigation .nav-link .nav-more-icon {
+            vertical-align: middle;
+            display: table-cell;
+        }
+        
+        .sidebar-navigation .nav-link .link-icon {
+            margin-right: .3rem;
+            line-height: 0;
+            width: 30px;
+            height: 30px;
+        }
+        
+        .sidebar-navigation .nav-link .nav-more-icon {
+            width: 10px;
+            height: 35px;
+        }
+        
+        .sidebar-navigation a>span.nav-more-icon svg {
+            width: 12px;
+            height: 12px;
+        }
+        
+        .sidebar-navigation>ul ul,
+        .sidebar-navigation>ul ul ul {
+            display: none;
+        }
+        
+        .sidebar-navigation li.active {
+            background: linear-gradient(90deg, rgba(44, 37, 161, 1) 0%, rgba(0, 61, 255, 1) 100%);
+            -webkit-box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+        }
+        
+        .sidebar-navigation li.active a,
+        .sidebar-navigation li.active a svg {
+            color: #fff;
+        }
+        
+        .sidebar-navigation ul li.active>a>.nav-more-icon {
+            -ms-transform: rotate(180deg);
+            -ms-transform-origin: 50% 50%;
+            -webkit-transform: rotate(180deg);
+            -webkit-transform-origin: 50% 50%;
+            transform: rotate(180deg);
+            transform-origin: 50% 50%;
+        }
+        
+        .sidebar-navigation .mgg-seperate {
+            width: 100%;
+            height: 1px;
+            background-color: #cfd8dc;
+        }
+        
+        @media (min-width: 992px) {
+            .mgg-sidebar {
+                transform: translateX(0);
+            }
+            .mgg-sidebar-fixed+.mgg-main-content {
+                margin-left: 60px;
+            }
+            .mgg-main-content-header {
+                height: 60px;
+                padding: 0 15px;
+            }
+            .mgg-sidebar-header {
+                padding: 0 20px;
+                transform: none;
+                height: 59px;
+            }
+        }
+        
+        @media (min-width: 1200px) {
+            .mgg-sidebar-fixed+.mgg-main-content {
+                margin-left: 250px;
+            }
+            .mgg-sidebar-fixed.sm+.mgg-main-content {
+                margin-left: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <aside class="mgg-sidebar mgg-sidebar-fixed">
+        <header class="mgg-sidebar-header d-flex">
+            <a href="#" class="sidebar-logo">MGG Dashboard</a>
+            <a href="#" class="toggle-sidebar">
+                <i data-feather="menu"></i>
+                <i data-feather="x"></i>
+            </a>
+        </header>
+        <main class="mgg-sidebar-body">
+            <div class="nano">
+                <div class="nano-content">
+                    <nav class="sidebar-navigation">
+                        <ul>
+                            <li class="active">
+                                <a href="../dashboard/dashboard2.html" class="nav-link active">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard 1</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="../dashboard/dashboard.html" class="nav-link">
+                                    <span class="link-icon"><i data-feather="home"></i></span>
+                                    <span class="link-title">Dashboard 2</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="layers"></i></span>
+                                    <span class="link-title">Layouts</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../layout/boxed.html" class="nav-link"><span class="link-title"> Boxed Layout</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../layout/full.html" class="nav-link"><span class="link-title">Full Layout</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="zap"></i></span>
+                                    <span class="link-title">Apps</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../app/chat.html" class="nav-link"><span class="link-title">Chat</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/inbox.html" class="nav-link"><span class="link-title">Inbox</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/file-manager.html" class="nav-link"><span class="link-title">File Manager</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">To Do</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../app/todo.html" class="nav-link"><span class="link-title">Invoice</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="key"></i></span>
+                                    <span class="link-title">User Pages</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../user/login.html" class="nav-link"><span class="link-title">Login</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/signup.html" class="nav-link"><span class="link-title">Sign Up</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../user/lock.html" class="nav-link"><span class="link-title">Account Lock</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="server"></i></span>
+                                    <span class="link-title">Components</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../component/alert.html" class="nav-link"><span class="link-title">Alert</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/button.html" class="nav-link"><span class="link-title">Button</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/tab.html" class="nav-link"><span class="link-title">Tab</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Feather Icons</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Datatables</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Widgets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Calendar</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Portlets</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Popover</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../component/icons.html" class="nav-link"><span class="link-title">Tooltip</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="file-minus"></i></span>
+                                    <span class="link-title">Forms</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="../form/form-ele.html" class="nav-link"><span class="link-title">Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/adv-form-ele.html" class="nav-link"><span class="link-title">Advance Form Elements</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-layout.html" class="nav-link"><span class="link-title">Form Layouts</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-validation.html" class="nav-link"><span class="link-title">Form Validation</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="../form/form-wizard.html" class="nav-link"><span class="link-title">Form Wizards</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="package"></i></span>
+                                    <span class="link-title">Plugins</span>
+                                </a>
+                            </li>
+                            <li class="mgg-seperate"></li>
+                            <li>
+                                <a href="#" class="nav-link">
+                                    <span class="link-icon"><i data-feather="copy"></i></span>
+                                    <span class="link-title">Multi Level</span>
+                                    <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                </a>
+                                <ul>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.1</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link">
+                                            <span class="link-title">Level 1.2</span>
+                                            <span class="nav-more-icon"><i data-feather="chevron-down"></i></span>
+                                        </a>
+                                        <ul>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.1</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.2</span></a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="nav-link"><span class="link-title">Level
+                                                        1.2.3</span></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="nav-link"><span class="link-title">Level 1.3</span></a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <!-- sidebar menu end -->
+                    </nav>
+                </div>
+            </div>
+        </main>
+    </aside>
+    <main class="mgg-main-content ht-100v p-0">
+        <header class="mgg-main-content-header">
+            <div class="mgg-header-wrapper d-flex align-content-center align-items-center">
+                <div class="mgg-header-logo">
+                    <h1>
+                        <a href="#" class="mgg-logo">
+                            <div class="mgg-logo-lg">MGG Dashboard</div>
+                        </a>
+                    </h1>
+                </div>
+                <div class="mgg-toggle-sidebar-group single-btn-group">
+
+                    <!-- <i class="close-sidebar" data-feather="x"></i>
+                    <i class="pin-sidebar" data-feather="circle"></i>
+                    <i class="pin-sidebar-small" data-feather="disc"></i> -->
+                    <!-- <i class="material-icons m-open-icon">&#xE5D2;</i> 
+                    <i class="material-icons m-close-icon">close</i>-->
+                </div>
+            </div>
+        </header>
+    </main>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="node_modules/feather-icons/dist/feather.min.js"></script>
+    <script src="plugins/nanoscroll/jquery.nanoscroller.min.js"></script>
+    <script>
+        feather.replace();
+
+        if ($('.mgg-sidebar-backdrop').length === 0) {
+            $('body').append('<div class="mgg-sidebar-backdrop"></div>');
+        }
+
+        $(".nano").nanoScroller({
+            preventPageScrolling: true
+        });
+
+
+
+        $('body').on('mouseenter', 'aside.mgg-sidebar.sm .mgg-sidebar-body', function(e) {
+            $(this).parent().addClass('hover');
+        })
+
+        $('body').on('mouseleave', 'aside.mgg-sidebar.sm .mgg-sidebar-body', function(e) {
+            $(this).parent().removeClass('hover');
+        })
+
+
+
+        function applySM(e) {
+            if (e.matches) {
+                console.log('match')
+                $('.mgg-sidebar').addClass('sm');
+            } else {
+                console.log('not match')
+                $('.mgg-sidebar').removeClass('sm');
+            }
+        }
+
+        var smclass = window.matchMedia('(min-width:992px) and (max-width: 1199.98px)');
+        applySM(smclass);
+        smclass.addListener(applySM);
+
+        $('.toggle-sidebar').on('click', function(e) {
+            e.preventDefault()
+
+            if (window.matchMedia('(min-width: 992px)').matches) {
+                $(this).closest('.mgg-sidebar').toggleClass('sm');
+            } else {
+                $('body').toggleClass('show-sidebar-overlay');
+            }
+
+            //asideBody.update()
+        });
+
+        $('.mgg-sidebar-backdrop').on('click', function() {
+            $('body').removeClass('show-sidebar-overlay');
+        });
+
+
+        if ($(window).width() < 992) {
+            $('.mgg-sidebar').removeClass('sm');
+        }
+
+
+
+
+        $(".sidebar-navigation li.active > ul").addClass(200);
+        $(".sidebar-navigation a").on("click", function(e) {
+            var a = $(this);
+            $(this).next().is("ul") ? (e.preventDefault(), a.parent().hasClass("active") ? (a.parent().removeClass("active"), a.next().slideUp(200)) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().toggleClass("active"), a.next().slideToggle(200))) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().addClass("active"))
+        });
+
+        // to close all open dropdown and collapse menus
+        $(document).on("click", function(e) {
+            var a = $(e.target);
+            !0 === $(".m-header-submenu").hasClass("active") && !a.hasClass("m-submenu-toggle") && a.parents(".m-header-submenu").length < 1 && $(".m-header-submenu").removeClass("active"), a.parents(".m-search-bar").length < 1 && !a.hasClass("m-search-bar") && !a.parent().hasClass("m-search-toggle") && !a.hasClass("m-search-toggle") && $(".m-search-bar").removeClass("active")
+        });
+
+        var openNavigate = function() {
+            $(window).width() < 760 && $("body").addClass("m-body-fixed"), $("body").addClass("m-opened-sidebar")
+        }
+    </script>
+</body>
+
+</html>

@@ -57,7 +57,15 @@ $(window).resize(function() {
 $(".sidebar-navigation li.active > ul").slideDown(200);
 $(".sidebar-navigation a").on("click", function(e) {
     var a = $(this);
-    $(this).next().is("ul") ? (e.preventDefault(), a.parent().hasClass("active") ? (a.parent().removeClass("active"), a.next().slideUp(200)) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().toggleClass("active"), a.next().slideToggle(200))) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().addClass("active"))
+    if ($(this).next().is("ul.open")) {
+        $(this).parent().find("ul.open").slideUp(200);
+        $(this).parent().find("ul.open").toggleClass('open');
+    } else {
+        $(this).parent().find("ul").slideDown(200);
+        $(this).parent().find("ul").toggleClass('open');
+    }
+    //$(this).next().is("ul") ? a.parent().find("ul").slideDown(200) : null;
+    //  (e.preventDefault(), a.parent().hasClass("active") ? (a.parent().removeClass("active"), a.next().slideUp(200)) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().toggleClass("active"), a.next().slideToggle(200))) : (a.parent().parent().find(".active ul").slideUp(200), a.parent().parent().find("li").removeClass("active"), a.parent().addClass("active"))
 });
 
 // to close all open dropdown and collapse menus

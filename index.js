@@ -70,27 +70,23 @@ router.get('/component/datatables', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/component/datatables.html'));
 });
 
-router.get('/form/form-ele', function(request, response) {
+router.get('/form/formEle', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/form/form-ele.html'));
 });
 
-router.get('/form/adv-form-ele', function(request, response) {
+router.get('/form/advFormEle', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/form/adv-form-ele.html'));
 });
 
-router.get('/form/form-layout', function(request, response) {
+router.get('/form/formLayout', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/form/form-layout.html'));
 });
 
-router.get('/form/adv-form-ele', function(request, response) {
-    response.sendFile(path.join(__dirname + '/template/adv-form-ele.html'));
-});
-
-router.get('/form/form-validation', function(request, response) {
+router.get('/form/formValidation', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/form/form-validation.html'));
 });
 
-router.get('/form/form-wizard', function(request, response) {
+router.get('/form/formWizard', function(request, response) {
     response.sendFile(path.join(__dirname + '/template/form/form-wizard.html'));
 });
 

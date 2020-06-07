@@ -2,6 +2,7 @@ var express = require('express');
 var app = express();
 var path = require("path");
 const router = express.Router();
+const PORT = process.env.PORT || 5000;
 
 router.use('/assets', express.static(__dirname + '/assets'));
 //app.use(express.static(__dirname + '/template'));
@@ -93,9 +94,9 @@ router.get('/form/formWizard', function(request, response) {
 
 //add the router
 app.use('/', router);
-app.listen(process.env.port || 3000);
+app.listen(PORT || 3000);
 
-console.log('Server Running at Port 3000');
+console.log('Server Running at Port ' + PORT);
 
 
 
